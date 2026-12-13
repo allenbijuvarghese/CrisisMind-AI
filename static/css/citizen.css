@@ -1,0 +1,516 @@
+/* CrisisMind AI - Citizen Emergency Portal Styles */
+html {
+  background-color: #070a13;
+}
+
+.citizen-page {
+  background-color: #070a13;
+  background-image: 
+    radial-gradient(circle at 50% -10%, rgba(14, 165, 233, 0.22) 0%, rgba(10, 14, 26, 0.98) 60%, #070a13 100%);
+  background-attachment: fixed;
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+/* Hotlines Banner */
+.emergency-hotline-bar {
+  background: rgba(15, 23, 42, 0.96);
+  border-bottom: 1px solid rgba(239, 68, 68, 0.35);
+  padding: 0.6rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 0.88rem;
+  color: #f1f5f9;
+}
+
+.hotline-pills {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.hotline-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.85rem;
+  background: rgba(220, 38, 38, 0.25);
+  border: 1.5px solid #ef4444;
+  border-radius: 9999px;
+  color: #fee2e2;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.82rem;
+  transition: all 0.2s ease;
+}
+
+.hotline-pill:hover {
+  background: #ef4444;
+  border-color: #ef4444;
+  color: #ffffff;
+  box-shadow: 0 0 14px rgba(239, 68, 68, 0.6);
+  transform: translateY(-1px);
+}
+
+.hotline-pill.amber {
+  background: rgba(217, 119, 6, 0.25);
+  border-color: #f59e0b;
+  color: #fef3c7;
+}
+
+.hotline-pill.amber:hover {
+  background: #f59e0b;
+  border-color: #f59e0b;
+  color: #ffffff;
+  box-shadow: 0 0 14px rgba(245, 158, 11, 0.6);
+}
+
+.hotline-pill.cyan {
+  background: rgba(8, 145, 178, 0.25);
+  border-color: #06b6d4;
+  color: #cffafe;
+}
+
+.hotline-pill.cyan:hover {
+  background: #06b6d4;
+  border-color: #06b6d4;
+  color: #ffffff;
+  box-shadow: 0 0 14px rgba(6, 182, 212, 0.6);
+}
+
+/* Citizen Main Container */
+.citizen-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+/* Citizen Hero */
+.citizen-hero {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.citizen-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.5rem 1.3rem;
+  border-radius: 9999px;
+  background: rgba(8, 47, 73, 0.85);
+  border: 1.5px solid #0284c7;
+  color: #38bdf8;
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-bottom: 1.1rem;
+  box-shadow: 0 4px 18px rgba(14, 165, 233, 0.25);
+  backdrop-filter: blur(12px);
+}
+
+.citizen-hero-badge span {
+  font-size: 1rem;
+  filter: drop-shadow(0 0 6px #38bdf8);
+}
+
+.citizen-hero h1 {
+  font-size: 2.6rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  margin-bottom: 0.9rem;
+  color: #ffffff;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.85);
+}
+
+.citizen-hero p {
+  color: #f1f5f9;
+  font-size: 1.12rem;
+  font-weight: 500;
+  max-width: 680px;
+  margin: 0 auto;
+  line-height: 1.65;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.75);
+}
+
+/* Split Layout for Desktop */
+.citizen-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 1.75rem;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .citizen-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Portal Card */
+.portal-card {
+  background: rgba(18, 25, 41, 0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: 0 16px 40px -8px rgba(0, 0, 0, 0.7);
+  position: relative;
+  overflow: hidden;
+}
+
+.portal-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #06b6d4, #3b82f6, #ef4444);
+}
+
+.portal-card-header {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.portal-card-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.portal-card-desc {
+  font-size: 0.88rem;
+  color: #cbd5e1;
+  margin-top: 0.3rem;
+}
+
+/* Category Grid Extended */
+.citizen-category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 0.6rem;
+  margin-top: 0.5rem;
+}
+
+.citizen-cat-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.85rem 0.5rem;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-sm);
+  color: #e2e8f0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.citizen-cat-btn .cat-icon {
+  font-size: 1.4rem;
+}
+
+.citizen-cat-btn:hover {
+  background: rgba(30, 41, 59, 0.95);
+  border-color: rgba(56, 189, 248, 0.5);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.citizen-cat-btn.active {
+  background: linear-gradient(135deg, rgba(6, 182, 212, 0.3), rgba(59, 130, 246, 0.35));
+  border-color: #38bdf8;
+  color: #38bdf8;
+  font-weight: 700;
+  box-shadow: 0 0 16px rgba(56, 189, 248, 0.35);
+}
+
+/* People in Danger Counter */
+.people-danger-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+}
+
+.danger-count-btn {
+  padding: 0.65rem;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-sm);
+  color: #e2e8f0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.danger-count-btn:hover {
+  border-color: rgba(56, 189, 248, 0.5);
+  color: #ffffff;
+}
+
+.danger-count-btn.active {
+  background: rgba(239, 68, 68, 0.3);
+  border-color: #ef4444;
+  color: #fecaca;
+  font-weight: 700;
+}
+
+/* Citizen Mini Map */
+.citizen-map-box {
+  height: 220px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-glass);
+  margin-top: 0.6rem;
+  margin-bottom: 0.5rem;
+  position: relative;
+}
+
+#citizenPinMap {
+  width: 100%;
+  height: 100%;
+}
+
+.map-pin-overlay-hint {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(8px);
+  padding: 0.35rem 0.65rem;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  color: #94a3b8;
+  z-index: 1000;
+  border: 1px solid var(--border-glass);
+  pointer-events: none;
+}
+
+/* Submit SOS Button */
+.btn-emergency-broadcast {
+  width: 100%;
+  padding: 1.05rem 1.5rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 50%, #b91c1c 100%);
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(239, 68, 68, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  transition: all 0.25s ease;
+  letter-spacing: 0.01em;
+}
+
+.btn-emergency-broadcast:hover {
+  background: linear-gradient(135deg, #f87171 0%, #ef4444 50%, #dc2626 100%);
+  box-shadow: 0 6px 26px rgba(239, 68, 68, 0.6);
+  transform: translateY(-2px);
+}
+
+.btn-emergency-broadcast:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Post-Submission Status Tracking Card */
+.tracking-card {
+  display: none;
+  animation: fadeIn 0.35s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.tracking-header {
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tracking-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin: 1.5rem 0;
+  position: relative;
+  padding-left: 1.75rem;
+}
+
+.tracking-timeline::before {
+  content: '';
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.timeline-step {
+  position: relative;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -1.75rem;
+  top: 2px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #1e293b;
+  border: 2px solid #475569;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+}
+
+.timeline-step.completed .timeline-dot {
+  background: #10b981;
+  border-color: #10b981;
+  color: #fff;
+}
+
+.timeline-step.active .timeline-dot {
+  background: #06b6d4;
+  border-color: #38bdf8;
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.8);
+  animation: pulse-ring 2s infinite;
+}
+
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.7); }
+  70% { box-shadow: 0 0 0 8px rgba(56, 189, 248, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0); }
+}
+
+.timeline-title {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.timeline-subtitle {
+  font-size: 0.84rem;
+  color: #cbd5e1;
+  margin-top: 0.2rem;
+}
+
+/* Safety Instructions Box */
+.safety-box {
+  background: rgba(245, 158, 11, 0.12);
+  border: 1.5px solid rgba(245, 158, 11, 0.35);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.safety-box h4 {
+  font-size: 1rem;
+  color: #fef08a;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+  font-weight: 700;
+}
+
+.safety-list {
+  list-style: none;
+  font-size: 0.88rem;
+  color: #f1f5f9;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.safety-list li {
+  position: relative;
+  padding-left: 1.3rem;
+}
+
+.safety-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #34d399;
+  font-weight: bold;
+}
+
+/* Quick Ticket Lookup Bar */
+.lookup-card {
+  background: rgba(18, 25, 41, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-md);
+  padding: 1.35rem;
+  margin-bottom: 1.5rem;
+}
+
+.lookup-card-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.lookup-card p {
+  color: #cbd5e1;
+}
+
+/* Role Switcher in Header */
+.portal-switch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.95rem;
+  border-radius: var(--radius-sm);
+  background: rgba(8, 47, 73, 0.7);
+  border: 1.5px solid rgba(56, 189, 248, 0.5);
+  color: #38bdf8;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.portal-switch-btn:hover {
+  background: rgba(14, 165, 233, 0.3);
+  border-color: #38bdf8;
+  color: #ffffff;
+  box-shadow: 0 0 14px rgba(56, 189, 248, 0.4);
+}

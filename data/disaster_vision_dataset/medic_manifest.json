@@ -1,0 +1,1589 @@
+{
+  "dataset_name": "QCRI MEDIC Benchmark (Multimodal Emergency Dataset for Disaster Response)",
+  "official_url": "https://crisisnlp.qcri.org/medic/",
+  "huggingface_repo": "https://huggingface.co/datasets/QCRI/MEDIC",
+  "classes": [
+    "Flood",
+    "Fire",
+    "Landslide",
+    "Earthquake",
+    "Normal"
+  ],
+  "counts": {
+    "Flood": 40,
+    "Fire": 40,
+    "Landslide": 40,
+    "Earthquake": 40,
+    "Normal": 40
+  },
+  "images": [
+    {
+      "row_idx": 24800,
+      "category": "Landslide",
+      "event_name": "landslide/images/google/000466.jpg",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24800_000466.jpg"
+    },
+    {
+      "row_idx": 24801,
+      "category": "Earthquake",
+      "event_name": "593688161601093633_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24801_593688161601093633_0.jpg"
+    },
+    {
+      "row_idx": 24802,
+      "category": "Normal",
+      "event_name": "928097797294952450_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24802_928097797294952450_0.jpg"
+    },
+    {
+      "row_idx": 24804,
+      "category": "Normal",
+      "event_name": "593695960372367360_0",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24804_593695960372367360_0.jpg"
+    },
+    {
+      "row_idx": 24805,
+      "category": "Earthquake",
+      "event_name": "592139587415244800_0",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24805_592139587415244800_0.jpg"
+    },
+    {
+      "row_idx": 24806,
+      "category": "Flood",
+      "event_name": "955157458422517762_2",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24806_955157458422517762_2.jpg"
+    },
+    {
+      "row_idx": 24808,
+      "category": "Fire",
+      "event_name": "984479637362405376_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24808_984479637362405376_0.jpg"
+    },
+    {
+      "row_idx": 24809,
+      "category": "Fire",
+      "event_name": "1022093363275685888_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24809_1022093363275685888_0.jpg"
+    },
+    {
+      "row_idx": 24810,
+      "category": "Earthquake",
+      "event_name": "592819798779781120_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24810_592819798779781120_0.png.jpg"
+    },
+    {
+      "row_idx": 24811,
+      "category": "Flood",
+      "event_name": "673185700016181249_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24811_673185700016181249_0.jpg"
+    },
+    {
+      "row_idx": 24812,
+      "category": "Fire",
+      "event_name": "923616779166998530_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24812_923616779166998530_0.jpg"
+    },
+    {
+      "row_idx": 24813,
+      "category": "Flood",
+      "event_name": "922809495524380673_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24813_922809495524380673_0.jpg"
+    },
+    {
+      "row_idx": 24814,
+      "category": "Landslide",
+      "event_name": "mud_slides/images/google/000031.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24814_000031.jpg"
+    },
+    {
+      "row_idx": 24815,
+      "category": "Earthquake",
+      "event_name": "593079335721959424_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24815_593079335721959424_0.jpg"
+    },
+    {
+      "row_idx": 24816,
+      "category": "Flood",
+      "event_name": "927302067235962881_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24816_927302067235962881_0.jpg"
+    },
+    {
+      "row_idx": 24818,
+      "category": "Landslide",
+      "event_name": "mudslide/images/google/000344.jpg",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24818_000344.jpg"
+    },
+    {
+      "row_idx": 24820,
+      "category": "Earthquake",
+      "event_name": "593657622903029760_1",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24820_593657622903029760_1.jpg"
+    },
+    {
+      "row_idx": 24821,
+      "category": "Landslide",
+      "event_name": "land_slide/images/google/000523.jpg",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24821_000523.jpg"
+    },
+    {
+      "row_idx": 24822,
+      "category": "Fire",
+      "event_name": "1022397601625399296_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24822_1022397601625399296_0.jpg"
+    },
+    {
+      "row_idx": 24823,
+      "category": "Normal",
+      "event_name": "673468795051200516_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24823_673468795051200516_0.jpg"
+    },
+    {
+      "row_idx": 24825,
+      "category": "Earthquake",
+      "event_name": "591903112396460033_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24825_591903112396460033_0.jpg"
+    },
+    {
+      "row_idx": 24826,
+      "category": "Landslide",
+      "event_name": "mud_slides/images/google/000495.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24826_000495.jpg"
+    },
+    {
+      "row_idx": 24827,
+      "category": "Landslide",
+      "event_name": "landslip/images/google/000275.jpg",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24827_000275.jpg"
+    },
+    {
+      "row_idx": 24828,
+      "category": "Normal",
+      "event_name": "593702916168421376_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24828_593702916168421376_0.jpg"
+    },
+    {
+      "row_idx": 24829,
+      "category": "Normal",
+      "event_name": "926962406688948224_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24829_926962406688948224_0.jpg"
+    },
+    {
+      "row_idx": 24830,
+      "category": "Earthquake",
+      "event_name": "597598389392506880_2",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24830_597598389392506880_2.jpg"
+    },
+    {
+      "row_idx": 24831,
+      "category": "Landslide",
+      "event_name": "land_slide/images/google/000483.png",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24831_000483.png.jpg"
+    },
+    {
+      "row_idx": 24832,
+      "category": "Earthquake",
+      "event_name": "597589817480851457_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24832_597589817480851457_0.jpg"
+    },
+    {
+      "row_idx": 24833,
+      "category": "Normal",
+      "event_name": "592125983597076480_2",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24833_592125983597076480_2.jpg"
+    },
+    {
+      "row_idx": 24834,
+      "category": "Earthquake",
+      "event_name": "973924353493450755_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24834_973924353493450755_0.jpg"
+    },
+    {
+      "row_idx": 24835,
+      "category": "Flood",
+      "event_name": "1030407921488683008_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24835_1030407921488683008_0.jpg"
+    },
+    {
+      "row_idx": 24837,
+      "category": "Fire",
+      "event_name": "980932293198979072_0",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24837_980932293198979072_0.jpg"
+    },
+    {
+      "row_idx": 24838,
+      "category": "Earthquake",
+      "event_name": "930201476303028231_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24838_930201476303028231_0.jpg"
+    },
+    {
+      "row_idx": 24841,
+      "category": "Earthquake",
+      "event_name": "598118270630166528_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24841_598118270630166528_0.jpg"
+    },
+    {
+      "row_idx": 24842,
+      "category": "Earthquake",
+      "event_name": "793709239969603584_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24842_793709239969603584_0.jpg"
+    },
+    {
+      "row_idx": 24843,
+      "category": "Earthquake",
+      "event_name": "593711347520708608_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24843_593711347520708608_0.jpg"
+    },
+    {
+      "row_idx": 24844,
+      "category": "Flood",
+      "event_name": "972736406350123008_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24844_972736406350123008_0.jpg"
+    },
+    {
+      "row_idx": 24845,
+      "category": "Normal",
+      "event_name": "922908916849225728_3",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24845_922908916849225728_3.jpg"
+    },
+    {
+      "row_idx": 24846,
+      "category": "Flood",
+      "event_name": "933754032811839488_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24846_933754032811839488_0.jpg"
+    },
+    {
+      "row_idx": 24847,
+      "category": "Earthquake",
+      "event_name": "958737724479082496_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24847_958737724479082496_0.jpg"
+    },
+    {
+      "row_idx": 24848,
+      "category": "Flood",
+      "event_name": "1030729559753326592_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24848_1030729559753326592_0.jpg"
+    },
+    {
+      "row_idx": 24849,
+      "category": "Earthquake",
+      "event_name": "792740111096029184_0",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24849_792740111096029184_0.jpg"
+    },
+    {
+      "row_idx": 24850,
+      "category": "Earthquake",
+      "event_name": "961172239977734144_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24850_961172239977734144_0.jpg"
+    },
+    {
+      "row_idx": 24853,
+      "category": "Earthquake",
+      "event_name": "592633117795549184_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24853_592633117795549184_0.jpg"
+    },
+    {
+      "row_idx": 24854,
+      "category": "Flood",
+      "event_name": "1034678159113744385_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24854_1034678159113744385_0.jpg"
+    },
+    {
+      "row_idx": 24855,
+      "category": "Fire",
+      "event_name": "977364314016362498_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24855_977364314016362498_0.jpg"
+    },
+    {
+      "row_idx": 24856,
+      "category": "Earthquake",
+      "event_name": "592178711882899456_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24856_592178711882899456_0.jpg"
+    },
+    {
+      "row_idx": 24858,
+      "category": "Fire",
+      "event_name": "1050316888004354048_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24858_1050316888004354048_0.jpg"
+    },
+    {
+      "row_idx": 24859,
+      "category": "Normal",
+      "event_name": "921031386198405120_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24859_921031386198405120_0.jpg"
+    },
+    {
+      "row_idx": 24861,
+      "category": "Normal",
+      "event_name": "593227655647866882_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24861_593227655647866882_0.jpg"
+    },
+    {
+      "row_idx": 24862,
+      "category": "Landslide",
+      "event_name": "land_slide/images/google/000030.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24862_000030.jpg"
+    },
+    {
+      "row_idx": 24863,
+      "category": "Flood",
+      "event_name": "927520917227421696_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24863_927520917227421696_0.jpg"
+    },
+    {
+      "row_idx": 24865,
+      "category": "Earthquake",
+      "event_name": "593713475450327040_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24865_593713475450327040_0.jpg"
+    },
+    {
+      "row_idx": 24866,
+      "category": "Flood",
+      "event_name": "982732239443251200_0",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24866_982732239443251200_0.jpg"
+    },
+    {
+      "row_idx": 24867,
+      "category": "Earthquake",
+      "event_name": "593258415402561536_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24867_593258415402561536_0.jpg"
+    },
+    {
+      "row_idx": 24868,
+      "category": "Normal",
+      "event_name": "906335893560201216_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24868_906335893560201216_0.jpg"
+    },
+    {
+      "row_idx": 24869,
+      "category": "Flood",
+      "event_name": "901897133703528453_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24869_901897133703528453_0.jpg"
+    },
+    {
+      "row_idx": 24870,
+      "category": "Earthquake",
+      "event_name": "791571085422624768_2",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24870_791571085422624768_2.jpg"
+    },
+    {
+      "row_idx": 24871,
+      "category": "Earthquake",
+      "event_name": "596599779666370561_1",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24871_596599779666370561_1.jpg"
+    },
+    {
+      "row_idx": 24872,
+      "category": "Flood",
+      "event_name": "927363619402145793_1",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24872_927363619402145793_1.jpg"
+    },
+    {
+      "row_idx": 24873,
+      "category": "Fire",
+      "event_name": "961368402899202048_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24873_961368402899202048_0.jpg"
+    },
+    {
+      "row_idx": 24874,
+      "category": "Fire",
+      "event_name": "977686756136022017_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24874_977686756136022017_0.jpg"
+    },
+    {
+      "row_idx": 24875,
+      "category": "Flood",
+      "event_name": "908013616695271425_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24875_908013616695271425_0.jpg"
+    },
+    {
+      "row_idx": 24876,
+      "category": "Fire",
+      "event_name": "923779420439027712_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24876_923779420439027712_0.jpg"
+    },
+    {
+      "row_idx": 24877,
+      "category": "Fire",
+      "event_name": "958837867933028353_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24877_958837867933028353_0.jpg"
+    },
+    {
+      "row_idx": 24878,
+      "category": "Landslide",
+      "event_name": "mudslide/images/google/000244.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24878_000244.jpg"
+    },
+    {
+      "row_idx": 24879,
+      "category": "Normal",
+      "event_name": "930779674480750594_1",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24879_930779674480750594_1.jpg"
+    },
+    {
+      "row_idx": 24881,
+      "category": "Earthquake",
+      "event_name": "593657930978754561_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24881_593657930978754561_0.jpg"
+    },
+    {
+      "row_idx": 24882,
+      "category": "Fire",
+      "event_name": "922480751337230336_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24882_922480751337230336_0.jpg"
+    },
+    {
+      "row_idx": 24883,
+      "category": "Landslide",
+      "event_name": "land_slide/images/google/000239.jpg",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24883_000239.jpg"
+    },
+    {
+      "row_idx": 24884,
+      "category": "Fire",
+      "event_name": "930367677054382080_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24884_930367677054382080_0.jpg"
+    },
+    {
+      "row_idx": 24886,
+      "category": "Earthquake",
+      "event_name": "797980375356211200_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24886_797980375356211200_0.jpg"
+    },
+    {
+      "row_idx": 24888,
+      "category": "Earthquake",
+      "event_name": "592685333373915137_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24888_592685333373915137_0.jpg"
+    },
+    {
+      "row_idx": 24890,
+      "category": "Normal",
+      "event_name": "598137504433311744_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24890_598137504433311744_0.jpg"
+    },
+    {
+      "row_idx": 24891,
+      "category": "Landslide",
+      "event_name": "land_slide/images/flickr/000154.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24891_000154.jpg"
+    },
+    {
+      "row_idx": 24892,
+      "category": "Flood",
+      "event_name": "904649991964282880_1",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24892_904649991964282880_1.jpg"
+    },
+    {
+      "row_idx": 24894,
+      "category": "Flood",
+      "event_name": "672704783904567296_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24894_672704783904567296_0.jpg"
+    },
+    {
+      "row_idx": 24895,
+      "category": "Flood",
+      "event_name": "673192425926602752_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24895_673192425926602752_0.jpg"
+    },
+    {
+      "row_idx": 24896,
+      "category": "Earthquake",
+      "event_name": "593228773945790465_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24896_593228773945790465_0.jpg"
+    },
+    {
+      "row_idx": 24897,
+      "category": "Landslide",
+      "event_name": "mud_slides/images/google/000159.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24897_000159.jpg"
+    },
+    {
+      "row_idx": 24899,
+      "category": "Normal",
+      "event_name": "911714755345338368_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_24899_911714755345338368_0.jpg"
+    },
+    {
+      "row_idx": 25000,
+      "category": "Fire",
+      "event_name": "928637849297129472_2",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25000_928637849297129472_2.jpg"
+    },
+    {
+      "row_idx": 25001,
+      "category": "Fire",
+      "event_name": "923675404812111873_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25001_923675404812111873_0.jpg"
+    },
+    {
+      "row_idx": 25002,
+      "category": "Fire",
+      "event_name": "1022713156374855680_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25002_1022713156374855680_0.jpg"
+    },
+    {
+      "row_idx": 25003,
+      "category": "Earthquake",
+      "event_name": "593767686842093571_3",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25003_593767686842093571_3.jpg"
+    },
+    {
+      "row_idx": 25004,
+      "category": "Fire",
+      "event_name": "924067352399962113_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25004_924067352399962113_0.jpg"
+    },
+    {
+      "row_idx": 25005,
+      "category": "Fire",
+      "event_name": "977953301378551808_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25005_977953301378551808_0.jpg"
+    },
+    {
+      "row_idx": 25006,
+      "category": "Fire",
+      "event_name": "1021768579501498369_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25006_1021768579501498369_0.jpg"
+    },
+    {
+      "row_idx": 25007,
+      "category": "Flood",
+      "event_name": "672736903637151745_1",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25007_672736903637151745_1.jpg"
+    },
+    {
+      "row_idx": 25008,
+      "category": "Earthquake",
+      "event_name": "798315808875278336_2",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25008_798315808875278336_2.jpg"
+    },
+    {
+      "row_idx": 25009,
+      "category": "Normal",
+      "event_name": "980914715839823874_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25009_980914715839823874_0.jpg"
+    },
+    {
+      "row_idx": 25010,
+      "category": "Normal",
+      "event_name": "673460417461645312_1",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25010_673460417461645312_1.jpg"
+    },
+    {
+      "row_idx": 25011,
+      "category": "Flood",
+      "event_name": "1034066334290591746_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25011_1034066334290591746_0.jpg"
+    },
+    {
+      "row_idx": 25012,
+      "category": "Fire",
+      "event_name": "921881743191347201_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25012_921881743191347201_0.jpg"
+    },
+    {
+      "row_idx": 25014,
+      "category": "Normal",
+      "event_name": "852010665417953281_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25014_852010665417953281_0.jpg"
+    },
+    {
+      "row_idx": 25015,
+      "category": "Fire",
+      "event_name": "922561260880740352_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25015_922561260880740352_0.jpg"
+    },
+    {
+      "row_idx": 25017,
+      "category": "Flood",
+      "event_name": "900363048455622657_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25017_900363048455622657_0.jpg"
+    },
+    {
+      "row_idx": 25019,
+      "category": "Fire",
+      "event_name": "921036791204872192_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25019_921036791204872192_0.jpg"
+    },
+    {
+      "row_idx": 25020,
+      "category": "Earthquake",
+      "event_name": "593543075177332736_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25020_593543075177332736_0.jpg"
+    },
+    {
+      "row_idx": 25021,
+      "category": "Normal",
+      "event_name": "592780992185815041_3",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25021_592780992185815041_3.jpg"
+    },
+    {
+      "row_idx": 25022,
+      "category": "Earthquake",
+      "event_name": "598010527244222464_1",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25022_598010527244222464_1.jpg"
+    },
+    {
+      "row_idx": 25024,
+      "category": "Flood",
+      "event_name": "969741316371427331_1",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25024_969741316371427331_1.jpg"
+    },
+    {
+      "row_idx": 25027,
+      "category": "Flood",
+      "event_name": "933823091528085509_2",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25027_933823091528085509_2.jpg"
+    },
+    {
+      "row_idx": 25028,
+      "category": "Flood",
+      "event_name": "928582777456427009_0",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25028_928582777456427009_0.jpg"
+    },
+    {
+      "row_idx": 25029,
+      "category": "Landslide",
+      "event_name": "land_slide/images/google/000115.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25029_000115.jpg"
+    },
+    {
+      "row_idx": 25030,
+      "category": "Earthquake",
+      "event_name": "593400115781455874_1",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25030_593400115781455874_1.jpg"
+    },
+    {
+      "row_idx": 25032,
+      "category": "Earthquake",
+      "event_name": "593444722904989698_0",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25032_593444722904989698_0.jpg"
+    },
+    {
+      "row_idx": 25034,
+      "category": "Earthquake",
+      "event_name": "911090045171331072_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25034_911090045171331072_0.jpg"
+    },
+    {
+      "row_idx": 25035,
+      "category": "Earthquake",
+      "event_name": "911463080667828224_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25035_911463080667828224_0.jpg"
+    },
+    {
+      "row_idx": 25037,
+      "category": "Landslide",
+      "event_name": "landslide/images/google/000464.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25037_000464.jpg"
+    },
+    {
+      "row_idx": 25038,
+      "category": "Flood",
+      "event_name": "672732156368523269_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25038_672732156368523269_0.jpg"
+    },
+    {
+      "row_idx": 25039,
+      "category": "Earthquake",
+      "event_name": "598467795446341632_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25039_598467795446341632_0.jpg"
+    },
+    {
+      "row_idx": 25040,
+      "category": "Fire",
+      "event_name": "981577596621197312_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25040_981577596621197312_0.jpg"
+    },
+    {
+      "row_idx": 25041,
+      "category": "Flood",
+      "event_name": "927117027717853185_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25041_927117027717853185_0.jpg"
+    },
+    {
+      "row_idx": 25042,
+      "category": "Normal",
+      "event_name": "592289268849979392_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25042_592289268849979392_0.jpg"
+    },
+    {
+      "row_idx": 25043,
+      "category": "Normal",
+      "event_name": "923717383390449664_1",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25043_923717383390449664_1.jpg"
+    },
+    {
+      "row_idx": 25044,
+      "category": "Earthquake",
+      "event_name": "597846654885056512_3",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25044_597846654885056512_3.jpg"
+    },
+    {
+      "row_idx": 25045,
+      "category": "Landslide",
+      "event_name": "landslide/images/google/000471.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25045_000471.jpg"
+    },
+    {
+      "row_idx": 25049,
+      "category": "Earthquake",
+      "event_name": "591931946520825857_1",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25049_591931946520825857_1.jpg"
+    },
+    {
+      "row_idx": 25050,
+      "category": "Flood",
+      "event_name": "937174614609838080_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25050_937174614609838080_0.jpg"
+    },
+    {
+      "row_idx": 25051,
+      "category": "Flood",
+      "event_name": "672447250933526529_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25051_672447250933526529_0.jpg"
+    },
+    {
+      "row_idx": 25052,
+      "category": "Earthquake",
+      "event_name": "593114499860824064_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25052_593114499860824064_0.jpg"
+    },
+    {
+      "row_idx": 25053,
+      "category": "Flood",
+      "event_name": "901780090786328576_1",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25053_901780090786328576_1.jpg"
+    },
+    {
+      "row_idx": 25054,
+      "category": "Flood",
+      "event_name": "951823052853014529_2",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25054_951823052853014529_2.jpg"
+    },
+    {
+      "row_idx": 25055,
+      "category": "Flood",
+      "event_name": "672528254817992704_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25055_672528254817992704_0.jpg"
+    },
+    {
+      "row_idx": 25056,
+      "category": "Earthquake",
+      "event_name": "592182721805320193_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25056_592182721805320193_0.jpg"
+    },
+    {
+      "row_idx": 25057,
+      "category": "Normal",
+      "event_name": "1030444239866540032_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25057_1030444239866540032_0.jpg"
+    },
+    {
+      "row_idx": 25058,
+      "category": "Normal",
+      "event_name": "592390957745606656_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25058_592390957745606656_0.jpg"
+    },
+    {
+      "row_idx": 25060,
+      "category": "Fire",
+      "event_name": "993714462598234112_1",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25060_993714462598234112_1.jpg"
+    },
+    {
+      "row_idx": 25061,
+      "category": "Normal",
+      "event_name": "597670434948001792_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25061_597670434948001792_0.jpg"
+    },
+    {
+      "row_idx": 25062,
+      "category": "Normal",
+      "event_name": "800582157336879105_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25062_800582157336879105_0.jpg"
+    },
+    {
+      "row_idx": 25065,
+      "category": "Fire",
+      "event_name": "921303771417890816_1",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25065_921303771417890816_1.jpg"
+    },
+    {
+      "row_idx": 25066,
+      "category": "Normal",
+      "event_name": "1034618189567721472_1",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25066_1034618189567721472_1.jpg"
+    },
+    {
+      "row_idx": 25068,
+      "category": "Flood",
+      "event_name": "652511386283679744_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25068_652511386283679744_0.jpg"
+    },
+    {
+      "row_idx": 25072,
+      "category": "Normal",
+      "event_name": "1039449469681426433_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25072_1039449469681426433_0.jpg"
+    },
+    {
+      "row_idx": 25073,
+      "category": "Flood",
+      "event_name": "1030756725966745600_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25073_1030756725966745600_0.jpg"
+    },
+    {
+      "row_idx": 25074,
+      "category": "Landslide",
+      "event_name": "landslip/images/google/000055.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25074_000055.jpg"
+    },
+    {
+      "row_idx": 25075,
+      "category": "Landslide",
+      "event_name": "landslip/images/google/000040.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25075_000040.jpg"
+    },
+    {
+      "row_idx": 25076,
+      "category": "Normal",
+      "event_name": "925470896718000128_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25076_925470896718000128_0.jpg"
+    },
+    {
+      "row_idx": 25079,
+      "category": "Landslide",
+      "event_name": "mud_slides/images/google/000486.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25079_000486.jpg"
+    },
+    {
+      "row_idx": 25080,
+      "category": "Flood",
+      "event_name": "1030671171409174528_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25080_1030671171409174528_0.jpg"
+    },
+    {
+      "row_idx": 25081,
+      "category": "Landslide",
+      "event_name": "landslip/images/google/000089.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25081_000089.jpg"
+    },
+    {
+      "row_idx": 25084,
+      "category": "Normal",
+      "event_name": "592656927525580802_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25084_592656927525580802_0.jpg"
+    },
+    {
+      "row_idx": 25085,
+      "category": "Fire",
+      "event_name": "978188365358092288_0",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25085_978188365358092288_0.jpg"
+    },
+    {
+      "row_idx": 25087,
+      "category": "Fire",
+      "event_name": "1021936998720798721_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25087_1021936998720798721_0.jpg"
+    },
+    {
+      "row_idx": 25089,
+      "category": "Landslide",
+      "event_name": "mud_slides/images/google/000042.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25089_000042.jpg"
+    },
+    {
+      "row_idx": 25090,
+      "category": "Flood",
+      "event_name": "673198047229296640_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25090_673198047229296640_0.jpg"
+    },
+    {
+      "row_idx": 25091,
+      "category": "Normal",
+      "event_name": "922893694109474818_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25091_922893694109474818_0.jpg"
+    },
+    {
+      "row_idx": 25093,
+      "category": "Flood",
+      "event_name": "906661273043128321_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25093_906661273043128321_0.jpg"
+    },
+    {
+      "row_idx": 25094,
+      "category": "Flood",
+      "event_name": "923145147902189569_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25094_923145147902189569_0.jpg"
+    },
+    {
+      "row_idx": 25096,
+      "category": "Flood",
+      "event_name": "1030665273211277312_3",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25096_1030665273211277312_3.jpg"
+    },
+    {
+      "row_idx": 25097,
+      "category": "Normal",
+      "event_name": "593761918009114625_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25097_593761918009114625_0.jpg"
+    },
+    {
+      "row_idx": 25098,
+      "category": "Flood",
+      "event_name": "980327004313616384_3",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25098_980327004313616384_3.jpg"
+    },
+    {
+      "row_idx": 25202,
+      "category": "Normal",
+      "event_name": "968949021703397376_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25202_968949021703397376_0.jpg"
+    },
+    {
+      "row_idx": 25210,
+      "category": "Fire",
+      "event_name": "1022258332982304785_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25210_1022258332982304785_0.jpg"
+    },
+    {
+      "row_idx": 25213,
+      "category": "Normal",
+      "event_name": "652219531520249856_1",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25213_652219531520249856_1.jpg"
+    },
+    {
+      "row_idx": 25214,
+      "category": "Fire",
+      "event_name": "927484743146397696_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25214_927484743146397696_0.jpg"
+    },
+    {
+      "row_idx": 25216,
+      "category": "Landslide",
+      "event_name": "landslip/images/bing/000004.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25216_000004.jpg"
+    },
+    {
+      "row_idx": 25217,
+      "category": "Fire",
+      "event_name": "959226033940680704_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25217_959226033940680704_0.jpg"
+    },
+    {
+      "row_idx": 25220,
+      "category": "Normal",
+      "event_name": "970447611885912064_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25220_970447611885912064_0.jpg"
+    },
+    {
+      "row_idx": 25222,
+      "category": "Fire",
+      "event_name": "922261705266212864_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25222_922261705266212864_0.jpg"
+    },
+    {
+      "row_idx": 25223,
+      "category": "Fire",
+      "event_name": "981346677989797888_0",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25223_981346677989797888_0.jpg"
+    },
+    {
+      "row_idx": 25224,
+      "category": "Landslide",
+      "event_name": "landslide/images/google/000235.jpg",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25224_000235.jpg"
+    },
+    {
+      "row_idx": 25226,
+      "category": "Normal",
+      "event_name": "913071313413181445_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25226_913071313413181445_0.jpg"
+    },
+    {
+      "row_idx": 25227,
+      "category": "Normal",
+      "event_name": "1031359725043163136_3",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25227_1031359725043163136_3.jpg"
+    },
+    {
+      "row_idx": 25231,
+      "category": "Normal",
+      "event_name": "592342097958543362_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25231_592342097958543362_0.jpg"
+    },
+    {
+      "row_idx": 25233,
+      "category": "Fire",
+      "event_name": "1022060727044108288_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25233_1022060727044108288_0.jpg"
+    },
+    {
+      "row_idx": 25236,
+      "category": "Fire",
+      "event_name": "972962873466114052_0",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25236_972962873466114052_0.jpg"
+    },
+    {
+      "row_idx": 25238,
+      "category": "Landslide",
+      "event_name": "land_slide/images/google/000673.jpg",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25238_000673.jpg"
+    },
+    {
+      "row_idx": 25240,
+      "category": "Normal",
+      "event_name": "980096401429450752_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25240_980096401429450752_0.jpg"
+    },
+    {
+      "row_idx": 25242,
+      "category": "Landslide",
+      "event_name": "land_slide/images/google/000311.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25242_000311.jpg"
+    },
+    {
+      "row_idx": 25243,
+      "category": "Landslide",
+      "event_name": "land_collapse/images/google/000018.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25243_000018.jpg"
+    },
+    {
+      "row_idx": 25248,
+      "category": "Landslide",
+      "event_name": "rockslide/images/google/000047.jpg",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25248_000047.jpg"
+    },
+    {
+      "row_idx": 25249,
+      "category": "Fire",
+      "event_name": "928811139223474177_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25249_928811139223474177_0.jpg"
+    },
+    {
+      "row_idx": 25250,
+      "category": "Landslide",
+      "event_name": "mudslide/images/google/000176.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25250_000176.jpg"
+    },
+    {
+      "row_idx": 25251,
+      "category": "Fire",
+      "event_name": "1021731601728778241_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25251_1021731601728778241_0.jpg"
+    },
+    {
+      "row_idx": 25254,
+      "category": "Normal",
+      "event_name": "924271717240975360_2",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25254_924271717240975360_2.jpg"
+    },
+    {
+      "row_idx": 25255,
+      "category": "Landslide",
+      "event_name": "land_slide/images/google/000166.jpg",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25255_000166.jpg"
+    },
+    {
+      "row_idx": 25258,
+      "category": "Normal",
+      "event_name": "971434113411432448_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25258_971434113411432448_0.jpg"
+    },
+    {
+      "row_idx": 25260,
+      "category": "Fire",
+      "event_name": "969446136699346945_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25260_969446136699346945_0.jpg"
+    },
+    {
+      "row_idx": 25261,
+      "category": "Landslide",
+      "event_name": "mud_slides/images/bing/000044.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25261_000044.jpg"
+    },
+    {
+      "row_idx": 25262,
+      "category": "Normal",
+      "event_name": "906328756033388545_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25262_906328756033388545_0.jpg"
+    },
+    {
+      "row_idx": 25263,
+      "category": "Fire",
+      "event_name": "921418094404399104_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25263_921418094404399104_0.jpg"
+    },
+    {
+      "row_idx": 25264,
+      "category": "Landslide",
+      "event_name": "mud_slides/images/flickr/000235.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25264_000235.jpg"
+    },
+    {
+      "row_idx": 25266,
+      "category": "Fire",
+      "event_name": "938288085221216256_0",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25266_938288085221216256_0.jpg"
+    },
+    {
+      "row_idx": 25268,
+      "category": "Landslide",
+      "event_name": "land_slide/images/google/000353.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25268_000353.jpg"
+    },
+    {
+      "row_idx": 25269,
+      "category": "Normal",
+      "event_name": "592663926673932288_0",
+      "damage_severity": 0,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25269_592663926673932288_0.jpg"
+    },
+    {
+      "row_idx": 25272,
+      "category": "Landslide",
+      "event_name": "land_slide/images/google/000666.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25272_000666.jpg"
+    },
+    {
+      "row_idx": 25273,
+      "category": "Fire",
+      "event_name": "993589927441920000_0",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25273_993589927441920000_0.jpg"
+    },
+    {
+      "row_idx": 25276,
+      "category": "Landslide",
+      "event_name": "mud_slides/images/bing/000093.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25276_000093.jpg"
+    },
+    {
+      "row_idx": 25293,
+      "category": "Landslide",
+      "event_name": "landslide/images/google/000417.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25293_000417.jpg"
+    },
+    {
+      "row_idx": 25298,
+      "category": "Landslide",
+      "event_name": "mud_slides/images/google/000191.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25298_000191.jpg"
+    },
+    {
+      "row_idx": 25400,
+      "category": "Landslide",
+      "event_name": "landslip/images/google/000182.jpg",
+      "damage_severity": 1,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25400_000182.jpg"
+    },
+    {
+      "row_idx": 25425,
+      "category": "Landslide",
+      "event_name": "mud_slides/images/google/000549.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25425_000549.jpg"
+    },
+    {
+      "row_idx": 25428,
+      "category": "Landslide",
+      "event_name": "rockslide/images/google/000057.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25428_000057.jpg"
+    },
+    {
+      "row_idx": 25432,
+      "category": "Landslide",
+      "event_name": "land_slide/images/google/000002.jpg",
+      "damage_severity": 2,
+      "source": "QCRI MEDIC (crisisnlp.qcri.org/medic)",
+      "file_name": "medic_25432_000002.jpg"
+    }
+  ]
+}

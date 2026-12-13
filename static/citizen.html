@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Citizen Emergency Portal - CrisisMind AI (Kerala KSDMA)</title>
+  <meta name="description" content="Direct citizen emergency reporting portal for immediate disaster triage, rescue assistance, and multi-agent emergency response in Kerala.">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  
+  <!-- Modern Typography from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Leaflet CSS for Pinpoint Location -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+  
+  <!-- Design System & Citizen Stylesheets -->
+  <link rel="stylesheet" href="/static/css/style.css">
+  <link rel="stylesheet" href="/static/css/citizen.css">
+</head>
+<body class="citizen-page">
+
+  <!-- Top Emergency Hotlines Bar -->
+  <aside class="emergency-hotline-bar" aria-label="Emergency Hotlines">
+    <div style="display: flex; align-items: center; gap: 0.5rem;">
+      <span style="font-size: 1rem;">🆘</span>
+      <strong>Immediate Life-Threat Helplines:</strong>
+    </div>
+    <div class="hotline-pills">
+      <a href="tel:112" class="hotline-pill" title="National Emergency Helpline">
+        <span>🚨</span> Call 112 (National Emergency)
+      </a>
+      <a href="tel:1077" class="hotline-pill amber" title="Disaster Control Room">
+        <span>📞</span> Call 1077 (Disaster Control)
+      </a>
+      <a href="tel:108" class="hotline-pill cyan" title="Free Medical Ambulance">
+        <span>🚑</span> Call 108 (Ambulance)
+      </a>
+      <a href="tel:101" class="hotline-pill" title="Fire and Rescue Services">
+        <span>🚒</span> Call 101 (Fire & Rescue)
+      </a>
+    </div>
+  </aside>
+
+  <!-- App Header -->
+  <header class="app-header glass">
+    <div class="brand-container">
+      <div class="brand-logo-icon" style="background: linear-gradient(135deg, #ef4444, #f97316);">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+      </div>
+      <div>
+        <div class="brand-title">CrisisMind AI</div>
+        <div class="brand-subtitle">Public Emergency Reporting • Citizen Portal</div>
+      </div>
+    </div>
+
+    <!-- Header Actions & Authority Switcher -->
+    <div class="header-actions">
+      <div class="live-pulse">
+        <span class="pulse-dot"></span>
+        <span id="aiStatusBadge">AI Triage Engine Active</span>
+      </div>
+      
+      <a href="/authority" class="portal-switch-btn" title="Switch to Authorized Emergency Operations Center">
+        <span>🛡️</span> Officer / Authority EOC ➔
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="citizen-container">
+    
+    <!-- Hero Banner -->
+    <section class="citizen-hero">
+      <div class="citizen-hero-badge">
+        <span>⚡</span> Direct Broadcast to Kerala State Disaster Management (KSDMA)
+      </div>
+      <h1>Report an Emergency or Request Rescue</h1>
+      <p>
+        Your report is analyzed within seconds by our 6-agent autonomous AI engine, classified by severity, and routed directly to the nearest NDRF, Fire & Rescue, and Medical teams.
+      </p>
+    </section>
+
+    <!-- Main Workspace Grid -->
+    <div class="citizen-grid">
+      
+      <!-- Left Column: Reporting Portal Form & Live Tracking -->
+      <div class="portal-card">
+        
+        <!-- View 1: Active Emergency Form -->
+        <div id="reportingFormView">
+          <div class="portal-card-header">
+            <div>
+              <div class="portal-card-title">
+                <span>📢</span> Incident Details
+              </div>
+              <div class="portal-card-desc">Fill in as much detail as possible to speed up rescue response.</div>
+            </div>
+            <span class="badge badge-critical">Live Triage Ready</span>
+          </div>
+
+          <form id="citizenEmergencyForm" onsubmit="handleCitizenSubmit(event)">
+            
+            <!-- Step 1: Disaster Category -->
+            <div class="form-group">
+              <label class="form-label">1. Disaster Category *</label>
+              <div class="citizen-category-grid">
+                <button type="button" class="citizen-cat-btn active" onclick="selectCitizenCat('Flood', this)">
+                  <span class="cat-icon">🌊</span>
+                  <span>Flood</span>
+                </button>
+                <button type="button" class="citizen-cat-btn" onclick="selectCitizenCat('Landslide', this)">
+                  <span class="cat-icon">⛰️</span>
+                  <span>Landslide</span>
+                </button>
+                <button type="button" class="citizen-cat-btn" onclick="selectCitizenCat('Fire', this)">
+                  <span class="cat-icon">🔥</span>
+                  <span>Fire</span>
+                </button>
+                <button type="button" class="citizen-cat-btn" onclick="selectCitizenCat('Medical', this)">
+                  <span class="cat-icon">🚑</span>
+                  <span>Medical</span>
+                </button>
+                <button type="button" class="citizen-cat-btn" onclick="selectCitizenCat('Earthquake', this)">
+                  <span class="cat-icon">🏚️</span>
+                  <span>Collapse</span>
+                </button>
+                <button type="button" class="citizen-cat-btn" onclick="selectCitizenCat('Cyclone', this)">
+                  <span class="cat-icon">🌪️</span>
+                  <span>Cyclone</span>
+                </button>
+                <button type="button" class="citizen-cat-btn" onclick="selectCitizenCat('Industrial Hazard', this)">
+                  <span class="cat-icon">⚠️</span>
+                  <span>Gas/Hazard</span>
+                </button>
+              </div>
+              <input type="hidden" id="citizenDisasterType" value="Flood">
+            </div>
+
+            <!-- Step 2: What is happening? -->
+            <div class="form-group">
+              <label class="form-label">2. What is happening? (Eye-witness Description) *</label>
+              <textarea 
+                id="citizenDescription" 
+                class="form-textarea" 
+                rows="4" 
+                placeholder="Example: Flood water has reached chest level. 4 family members including an elderly person are trapped on the terrace. Water level rising fast!" 
+                required
+              ></textarea>
+            </div>
+
+            <!-- Step 3: People in Danger -->
+            <div class="form-group">
+              <label class="form-label">3. Estimated People in Immediate Danger</label>
+              <div class="people-danger-grid">
+                <button type="button" class="danger-count-btn active" onclick="selectPeopleCount('1 Person', this)">1</button>
+                <button type="button" class="danger-count-btn" onclick="selectPeopleCount('2 to 5 Persons', this)">2 - 5</button>
+                <button type="button" class="danger-count-btn" onclick="selectPeopleCount('6 to 10 Persons', this)">6 - 10</button>
+                <button type="button" class="danger-count-btn" onclick="selectPeopleCount('10+ Persons', this)">10+</button>
+              </div>
+              <input type="hidden" id="citizenPeopleCount" value="1 Person">
+            </div>
+
+            <!-- Step 4: Location & Map Pin -->
+            <div class="form-group">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+                <label class="form-label" style="margin-bottom: 0;">4. Incident Location (GPS) *</label>
+                <button type="button" class="btn btn-outline btn-sm" style="padding: 0.25rem 0.6rem; color: #38bdf8; border-color: rgba(56, 189, 248, 0.4);" onclick="detectCitizenGps()">
+                  📍 Auto-Detect My GPS
+                </button>
+              </div>
+
+              <!-- Interactive Pin Map -->
+              <div class="citizen-map-box">
+                <div class="map-pin-overlay-hint">📍 Tap or drag to pinpoint location</div>
+                <div id="citizenPinMap"></div>
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
+                <div>
+                  <input type="number" step="any" id="citizenLatitude" class="form-input" placeholder="Latitude" value="10.1150" required>
+                </div>
+                <div>
+                  <input type="number" step="any" id="citizenLongitude" class="form-input" placeholder="Longitude" value="76.3550" required>
+                </div>
+              </div>
+
+              <div style="margin-top: 0.5rem;">
+                <input type="text" id="citizenLandmark" class="form-input" placeholder="Landmark or Address (e.g. Near Aluva Metro Station, Old Post Office Road)">
+              </div>
+            </div>
+
+            <!-- Step 5: Photo / Camera Upload -->
+            <div class="form-group">
+              <label class="form-label" style="display: flex; justify-content: space-between; align-items: center;">
+                <span>5. Attach Photo Evidence (Camera / Gallery)</span>
+                <span style="font-size: 0.78rem; color: #cbd5e1;">Optional • Speeds up AI verification</span>
+              </label>
+
+              <input type="file" id="citizenFileInput" accept="image/*" capture="environment" style="display: none;" onchange="handleCitizenFileSelected(event)">
+              
+              <div id="citizenDropzone" class="photo-dropzone-box" onclick="document.getElementById('citizenFileInput').click()">
+                <div style="font-size: 2rem; margin-bottom: 0.35rem;">📷</div>
+                <div style="font-size: 0.92rem; font-weight: 700; color: #38bdf8;">Take Photo or Upload Image</div>
+                <div style="font-size: 0.8rem; color: #cbd5e1; margin-top: 0.2rem;">Tap here to open device camera or gallery</div>
+              </div>
+
+              <!-- Upload Preview Container -->
+              <div id="citizenPhotoPreview" style="display: none; margin-top: 0.75rem; padding: 0.65rem; background: rgba(15, 23, 42, 0.75); border-radius: 8px; border: 1px solid var(--border-glass); align-items: center; justify-content: space-between;">
+                <div style="display: flex; align-items: center; gap: 0.75rem;">
+                  <img id="citizenPreviewImg" src="" alt="Photo Preview" style="width: 54px; height: 54px; border-radius: 6px; object-fit: cover; border: 1px solid rgba(255, 255, 255, 0.2);">
+                  <div>
+                    <div id="citizenPreviewName" style="font-size: 0.82rem; font-weight: 600; color: #f8fafc; max-width: 220px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">photo.jpg</div>
+                    <div id="citizenPreviewStatus" style="font-size: 0.74rem; color: #34d399;">Ready for submission</div>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" onclick="removeCitizenPhoto(event)" style="color: #f87171; border-color: rgba(248, 113, 113, 0.3);">✕ Remove</button>
+              </div>
+
+              <input type="hidden" id="citizenImageUrl" value="">
+            </div>
+
+            <!-- Step 6: Callback Phone Number -->
+            <div class="form-group">
+              <label class="form-label">6. Contact Phone Number (For Rescue Team Call-back)</label>
+              <input type="tel" id="citizenContactPhone" class="form-input" placeholder="e.g. +91 98765 43210 (Optional)">
+            </div>
+
+            <!-- Emergency Broadcast Submit -->
+            <div style="margin-top: 1.75rem;">
+              <button type="submit" id="citizenSubmitBtn" class="btn-emergency-broadcast">
+                <span>🚨</span> Broadcast Emergency Alert Now
+              </button>
+              <p style="text-align: center; font-size: 0.8rem; color: #cbd5e1; margin-top: 0.65rem;">
+                All false or prank reports are flagged by autonomous verification and tracked by cyber authorities.
+              </p>
+            </div>
+
+          </form>
+        </div>
+
+        <!-- View 2: Live Incident Tracking Screen (Appears on Submit) -->
+        <div id="trackingView" class="tracking-card">
+          <div class="tracking-header">
+            <div>
+              <div style="display: flex; align-items: center; gap: 0.6rem;">
+                <h3 style="font-size: 1.25rem; font-weight: 700; color: #ffffff;">Report Received!</h3>
+                <span id="trackTicketBadge" class="badge badge-critical">Ticket #--</span>
+              </div>
+              <p style="font-size: 0.82rem; color: #a7f3d0; margin-top: 0.25rem;">
+                Your emergency report has been registered into the Kerala EOC live response queue.
+              </p>
+            </div>
+            <button class="btn btn-outline btn-sm" onclick="resetToNewReport()">+ New Report</button>
+          </div>
+
+          <!-- Live Multi-Agent Assessment Card -->
+          <div class="glass-card" style="padding: 1.25rem; margin-bottom: 1.5rem; border-left: 4px solid #38bdf8;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+              <div style="display: flex; gap: 0.5rem; align-items: center;">
+                <span id="trackDisasterBadge" class="badge badge-critical">Flood</span>
+                <span id="trackSeverityBadge" class="badge badge-critical">Severity: Critical</span>
+                <span id="trackPriorityBadge" class="badge badge-status">Priority: P1</span>
+              </div>
+              <span id="trackTime" style="font-size: 0.75rem; color: var(--text-muted);">Just now</span>
+            </div>
+
+            <p id="trackDescription" style="font-size: 0.9rem; color: var(--text-primary); margin: 0.5rem 0;">Incident description...</p>
+            
+            <div style="background: rgba(15, 23, 42, 0.6); border-radius: 8px; padding: 0.75rem; margin-top: 0.75rem; font-size: 0.82rem;">
+              <div style="display: flex; justify-content: space-between; margin-bottom: 0.25rem;">
+                <span style="color: var(--text-secondary);">Recommended Rescue Unit:</span>
+                <strong id="trackAssignedUnit" style="color: #60a5fa;">NDRF Water Rescue Unit</strong>
+              </div>
+              <div style="display: flex; justify-content: space-between;">
+                <span style="color: var(--text-secondary);">Autonomous AI ETA:</span>
+                <strong id="trackEta" style="color: #34d399;">~8.5 Minutes</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4-Stage Live Response Timeline -->
+          <h4 style="font-size: 0.95rem; font-weight: 700; color: #ffffff; margin-bottom: 0.5rem;">🚨 Live Response Progress</h4>
+          
+          <div class="tracking-timeline">
+            <div class="timeline-step completed">
+              <div class="timeline-dot">✓</div>
+              <div class="timeline-title">1. Broadcast Registered</div>
+              <div class="timeline-subtitle">Emergency coordinates and eyewitness report captured securely.</div>
+            </div>
+
+            <div class="timeline-step completed">
+              <div class="timeline-dot">✓</div>
+              <div class="timeline-title">2. Autonomous AI Triage Completed</div>
+              <div class="timeline-subtitle">Classification, verification score, severity, and safe route computed.</div>
+            </div>
+
+            <div class="timeline-step active">
+              <div class="timeline-dot">⚡</div>
+              <div class="timeline-title">3. Kerala EOC Commander Alerted</div>
+              <div class="timeline-subtitle">Incident placed into the prioritized emergency dispatch queue.</div>
+            </div>
+
+            <div class="timeline-step">
+              <div class="timeline-dot">4</div>
+              <div class="timeline-title">4. Ground Rescue Fleet En Route</div>
+              <div class="timeline-subtitle">Rescue personnel dispatched to your coordinates.</div>
+            </div>
+          </div>
+
+          <!-- Disaster Survival Guidelines -->
+          <div class="safety-box">
+            <h4>
+              <span>🛡️</span> Crucial Instructions While Awaiting Rescue
+            </h4>
+            <ul id="safetyInstructionsList" class="safety-list">
+              <li>Stay on the highest stable structure or rooftop away from electrical wires.</li>
+              <li>Keep phone on low-power mode to preserve battery for rescue team contact.</li>
+              <li>Signal rescuers using a bright cloth, whistle, or flashlight.</li>
+              <li>Do NOT attempt to walk or drive through flowing water.</li>
+            </ul>
+          </div>
+
+          <div style="margin-top: 1.5rem; text-align: center;">
+            <button class="btn btn-outline" style="width: 100%;" onclick="refreshCurrentTicket()">
+              🔄 Refresh Ticket Status
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Right Column: Quick Status Lookup & Emergency Guidelines -->
+      <aside>
+        
+        <!-- Track Existing Report Card -->
+        <div class="lookup-card">
+          <div class="lookup-card-title">
+            <span>🔎</span> Check Report Status
+          </div>
+          <p style="font-size: 0.85rem; color: #cbd5e1; margin-bottom: 0.75rem;">
+            Already submitted an incident? Enter your Ticket ID to check live triage & dispatch status:
+          </p>
+          <div style="display: flex; gap: 0.5rem;">
+            <input type="number" id="lookupTicketInput" class="form-input" placeholder="e.g. 1" style="padding: 0.45rem 0.75rem;">
+            <button class="btn btn-primary btn-sm" onclick="trackTicketById()">Track</button>
+          </div>
+          <div id="lookupResultBox" style="display: none; margin-top: 0.75rem; font-size: 0.8rem;"></div>
+        </div>
+
+        <!-- Kerala Emergency Directory -->
+        <div class="glass-card" style="padding: 1.25rem; margin-bottom: 1.5rem;">
+          <h3 style="font-size: 0.95rem; font-weight: 700; color: #ffffff; margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.4rem;">
+            <span>📍</span> Kerala District Control Rooms
+          </h3>
+          <div style="font-size: 0.85rem; color: #e2e8f0; line-height: 1.6;">
+            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-glass); padding: 0.35rem 0;">
+              <span>State EOC (Thiruvananthapuram)</span>
+              <a href="tel:04712331645" style="color: #38bdf8; text-decoration: none; font-weight: 600;">0471-2331645</a>
+            </div>
+            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-glass); padding: 0.35rem 0;">
+              <span>Ernakulam EOC (Kochi)</span>
+              <a href="tel:04842423513" style="color: #38bdf8; text-decoration: none; font-weight: 600;">0484-2423513</a>
+            </div>
+            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-glass); padding: 0.35rem 0;">
+              <span>Wayanad Disaster Control</span>
+              <a href="tel:04936204151" style="color: #38bdf8; text-decoration: none; font-weight: 600;">04936-204151</a>
+            </div>
+            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-glass); padding: 0.35rem 0;">
+              <span>Marine & Coastal Rescue</span>
+              <a href="tel:1093" style="color: #38bdf8; text-decoration: none; font-weight: 600;">1093</a>
+            </div>
+            <div style="display: flex; justify-content: space-between; padding: 0.35rem 0;">
+              <span>Forest Fire Alert</span>
+              <a href="tel:18004254733" style="color: #38bdf8; text-decoration: none; font-weight: 600;">1800-425-4733</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Disaster Preparedness Quick Rules -->
+        <div class="glass-card" style="padding: 1.25rem;">
+          <h3 style="font-size: 0.95rem; font-weight: 700; color: #ffffff; margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.4rem;">
+            <span>⚠️</span> What to do in an Emergency
+          </h3>
+          <ul style="font-size: 0.85rem; color: #e2e8f0; display: flex; flex-direction: column; gap: 0.5rem; padding-left: 1.1rem;">
+            <li>Keep emergency contacts and ID cards in a waterproof pouch.</li>
+            <li>Turn off main power switches and LPG cylinders if water enters the premises.</li>
+            <li>Do not consume flood water; drink only boiled water.</li>
+            <li>In landslide-prone slopes, relocate to nearest designated relief camp immediately upon heavy rain alert.</li>
+          </ul>
+        </div>
+
+      </aside>
+
+    </div>
+
+  </main>
+
+  <!-- Leaflet Map JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  
+  <!-- Citizen Portal Logic -->
+  <script src="/static/js/citizen.js"></script>
+</body>
+</html>

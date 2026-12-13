@@ -1,0 +1,1 @@
+"""CrisisMind AI Application Package"""

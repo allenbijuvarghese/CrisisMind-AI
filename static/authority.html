@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CrisisMind AI - Kerala State Disaster Response Center (KSDMA EOC)</title>
+  <meta name="description" content="AI-assisted Kerala disaster response platform combining autonomous multi-agent triage, real-time situational awareness, and resource allocation.">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  
+  <!-- Modern Typography from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Leaflet CSS for Geospatial Operations -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+  
+  <!-- Application Stylesheet -->
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+  <!-- App Header -->
+  <header class="app-header glass">
+    <div class="brand-container">
+      <div class="brand-logo-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+      </div>
+      <div>
+        <div class="brand-title">CrisisMind AI <span class="badge badge-low" style="font-size: 0.65rem; vertical-align: middle; margin-left: 0.35rem;">Authority EOC</span></div>
+        <div class="brand-subtitle">Kerala Emergency Operations Center (KSDMA EOC)</div>
+      </div>
+    </div>
+
+    <!-- Mode Switcher Tabs -->
+    <nav class="nav-tabs">
+      <button id="navTabDashboard" class="nav-tab-btn active" onclick="switchView('dashboard')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        Command Center
+      </button>
+      <a href="/citizen" class="nav-tab-btn" style="text-decoration: none; border-color: rgba(6, 182, 212, 0.4); color: #38bdf8;" title="Open Citizen Emergency Reporting Portal">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        📢 Citizen Portal ➔
+      </a>
+      <button id="navTabFleet" class="nav-tab-btn" onclick="openFleetModal()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        Rescue Fleet
+      </button>
+
+      <button id="navTabSim" class="nav-tab-btn" onclick="triggerSimulation()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        ⚡ Simulate Incident
+      </button>
+    </nav>
+
+    <!-- Header Actions & Live Status -->
+    <div class="header-actions">
+      <div class="live-pulse">
+        <span class="pulse-dot"></span>
+        <span id="liveStatusText">6 AI Agents Online</span>
+      </div>
+      <button id="audioAlertBtn" class="btn btn-outline btn-sm" onclick="toggleAudioAlerts()" title="Toggle Critical Alarm Sound">
+        🔔 Audio Alert: ON
+      </button>
+    </div>
+  </header>
+
+  <!-- Critical Incident Alert Banner (Conditional) -->
+  <div id="criticalAlertBanner" class="siren-alert-banner" style="display: none;">
+    <div style="display: flex; align-items: center; gap: 0.75rem;">
+      <span style="font-size: 1.25rem;">⚠️</span>
+      <div>
+        <strong style="color: #f87171;">CRITICAL P1 EMERGENCY ACTIVE:</strong>
+        <span id="criticalAlertText" style="font-size: 0.85rem; color: #fecaca; margin-left: 0.5rem;">Immediate rescue resource deployment required.</span>
+      </div>
+    </div>
+    <button class="btn btn-sm btn-danger" onclick="focusCriticalIncident()">View & Dispatch</button>
+  </div>
+
+  <!-- Real-Time Metrics KPI Bar -->
+  <section class="metrics-grid">
+    <div class="metric-card glass-card">
+      <div class="metric-info">
+        <h4>Total Incidents</h4>
+        <div id="statTotalReports" class="metric-value">--</div>
+        <div class="metric-sub">Logged in database</div>
+      </div>
+      <div class="metric-icon-box" style="background: rgba(59, 130, 246, 0.15); color: #60a5fa;">📋</div>
+    </div>
+
+    <div class="metric-card glass-card metric-critical">
+      <div class="metric-info">
+        <h4>Critical P1 Alerts</h4>
+        <div id="statCriticalReports" class="metric-value">--</div>
+        <div class="metric-sub">Immediate life threat</div>
+      </div>
+      <div class="metric-icon-box">🚨</div>
+    </div>
+
+    <div class="metric-card glass-card metric-high">
+      <div class="metric-info">
+        <h4>Pending Triage</h4>
+        <div id="statPendingReports" class="metric-value">--</div>
+        <div class="metric-sub">Awaiting commander action</div>
+      </div>
+      <div class="metric-icon-box">⏳</div>
+    </div>
+
+    <div class="metric-card glass-card metric-fleet">
+      <div class="metric-info">
+        <h4>Rescue Fleet</h4>
+        <div id="statFleetStatus" class="metric-value">--</div>
+        <div class="metric-sub">Available for dispatch</div>
+      </div>
+      <div class="metric-icon-box">🚤</div>
+    </div>
+
+    <div class="metric-card glass-card metric-sla">
+      <div class="metric-info">
+        <h4>Average AI ETA</h4>
+        <div id="statAvgEta" class="metric-value">8.5m</div>
+        <div class="metric-sub">Autonomous route time</div>
+      </div>
+      <div class="metric-icon-box">⚡</div>
+    </div>
+  </section>
+
+  <!-- Main Command Workspace Layout -->
+  <main class="dashboard-workspace">
+    
+    <!-- Geospatial Tactical Map -->
+    <section class="map-container-wrapper glass-card">
+      <div class="map-toolbar">
+        <button id="chipAllIncidents" class="map-filter-chip active" onclick="filterMap('all')">📍 All Incidents</button>
+        <button id="chipCriticalIncidents" class="map-filter-chip" onclick="filterMap('Critical')">🚨 Critical Only</button>
+        <button id="chipFleet" class="map-filter-chip" onclick="toggleFleetLayer()">🚑 Rescue Fleet</button>
+        <button id="chipHazards" class="map-filter-chip" onclick="toggleHazardLayer()">⚠️ Hazard Zones</button>
+        <button class="map-filter-chip" onclick="resetMapView()">🎯 Reset Center</button>
+      </div>
+
+      <!-- Leaflet Map Mount Point -->
+      <div id="disasterMap"></div>
+    </section>
+
+    <!-- Sidebar Incident Triage & Live Feed -->
+    <aside class="sidebar-panel glass-card" style="padding: 1.25rem;">
+      <div class="panel-header">
+        <div class="panel-title">
+          <span>⚡ Live Triage Feed</span>
+          <span id="feedCountBadge" class="badge badge-status">0 Reports</span>
+        </div>
+        <button class="btn btn-outline btn-sm" onclick="loadAllData()" title="Refresh Feed">🔄</button>
+      </div>
+
+      <!-- Quick Category / Severity Filter -->
+      <div style="display: flex; gap: 0.4rem; overflow-x: auto; padding-bottom: 0.25rem;">
+        <button class="chip-btn active" onclick="filterList('all', this)">All</button>
+        <button class="chip-btn" onclick="filterList('Critical', this)">P1 Critical</button>
+        <button class="chip-btn" onclick="filterList('High', this)">P2 High</button>
+        <button class="chip-btn" onclick="filterList('Pending', this)">Pending</button>
+        <button class="chip-btn" onclick="filterList('Dispatched', this)">Dispatched</button>
+      </div>
+
+      <!-- Scrollable Incident List -->
+      <div id="incidentFeedContainer" class="incident-feed-scroll">
+        <!-- Rendered dynamically via JavaScript -->
+        <div style="text-align: center; color: var(--text-muted); padding: 2rem;">Loading incidents...</div>
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- Modal: Multi-Agent AI Inspector & Decision Breakdown -->
+  <div id="agentModal" class="modal-overlay">
+    <div class="modal-container">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalIncidentTitle" style="font-size: 1.2rem; font-weight: 700;">Incident #-- Multi-Agent Evaluation</h3>
+          <p id="modalIncidentSubtitle" style="font-size: 0.78rem; color: var(--text-secondary);">Autonomous Decision Trace & Verification Breakdown</p>
+        </div>
+        <button class="btn btn-outline btn-sm" onclick="closeAgentModal()">✕ Close</button>
+      </div>
+
+      <div class="modal-body custom-scroll">
+        <!-- Incident Context Summary -->
+        <div class="glass-card" style="padding: 1rem; border-left: 4px solid #38bdf8;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+            <div style="display: flex; gap: 0.5rem; align-items: center;">
+              <span id="modalDisasterBadge" class="badge badge-critical">Flood</span>
+              <span id="modalSeverityBadge" class="badge badge-critical">Critical</span>
+              <span id="modalPriorityBadge" class="badge badge-status">P1 - Critical</span>
+              <span id="modalStatusBadge" class="badge badge-status">Pending</span>
+            </div>
+            <span id="modalTimestamp" style="font-size: 0.75rem; color: var(--text-muted);">Timestamp</span>
+          </div>
+          <p id="modalDescription" style="font-size: 0.9rem; line-height: 1.5; color: var(--text-primary);">Description...</p>
+          
+          <!-- Eyewitness Photo Evidence Preview -->
+          <div id="modalImageSection" style="display: none; margin-top: 0.85rem; padding: 0.75rem; background: rgba(15, 23, 42, 0.6); border-radius: 8px; border: 1px solid var(--border-glass);">
+            <div style="font-size: 0.78rem; font-weight: 700; color: #38bdf8; margin-bottom: 0.4rem; display: flex; align-items: center; gap: 0.35rem;">
+              <span>📸</span> Eyewitness Photo Evidence (Uploaded by Citizen)
+            </div>
+            <a id="modalImageLink" href="#" target="_blank" title="Click to view full resolution image">
+              <img id="modalIncidentImage" src="" alt="Eyewitness Evidence" style="max-height: 200px; max-width: 100%; border-radius: 6px; border: 1px solid rgba(255, 255, 255, 0.15); object-fit: contain; background: #000;">
+            </a>
+          </div>
+
+          <div id="modalDuplicateBanner" style="display: none; margin-top: 0.75rem; padding: 0.5rem 0.75rem; background: rgba(139, 92, 246, 0.15); border: 1px solid rgba(139, 92, 246, 0.3); border-radius: 6px; font-size: 0.8rem; color: #c4b5fd;">
+            🔗 <strong>Duplicate Cluster:</strong> Clustered with existing Incident #<span id="modalDuplicateId"></span>.
+          </div>
+        </div>
+
+        <!-- 6-Agent Pipeline Cards -->
+        <div class="agent-pipeline-container">
+          
+          <!-- Agent 1: Classification -->
+          <div class="agent-step-box">
+            <div class="agent-step-header">
+              <span class="agent-name-tag">🤖 Classification Agent</span>
+              <span id="agentClsStatus" class="badge badge-low">Verified</span>
+            </div>
+            <div id="agentClsMetric" class="agent-metric-highlight" style="color: #38bdf8;">--</div>
+            <p id="agentClsReasoning" class="agent-reasoning-text">Analyzing text semantics...</p>
+          </div>
+
+          <!-- Agent 2: Verification & Duplicate -->
+          <div class="agent-step-box">
+            <div class="agent-step-header">
+              <span class="agent-name-tag">🛡️ Verification Agent</span>
+              <span id="agentVerStatus" class="badge badge-low">Genuine</span>
+            </div>
+            <div id="agentVerMetric" class="agent-metric-highlight" style="color: #34d399;">--</div>
+            <p id="agentVerReasoning" class="agent-reasoning-text">Spatial proximity and spam filtering...</p>
+          </div>
+
+          <!-- Agent 3: Severity Assessment -->
+          <div class="agent-step-box">
+            <div class="agent-step-header">
+              <span class="agent-name-tag">⚠️ Severity Agent</span>
+              <span id="agentSevStatus" class="badge badge-critical">Critical</span>
+            </div>
+            <div id="agentSevMetric" class="agent-metric-highlight" style="color: #f87171;">--</div>
+            <p id="agentSevReasoning" class="agent-reasoning-text">Casualty and structural damage assessment...</p>
+          </div>
+
+          <!-- Agent 4: Priority Ranking -->
+          <div class="agent-step-box">
+            <div class="agent-step-header">
+              <span class="agent-name-tag">📊 Priority Agent</span>
+              <span id="agentPrioStatus" class="badge badge-status">P1</span>
+            </div>
+            <div id="agentPrioMetric" class="agent-metric-highlight" style="color: #fb923c;">--</div>
+            <p id="agentPrioReasoning" class="agent-reasoning-text">Emergency queue optimization...</p>
+          </div>
+
+          <!-- Agent 5: Resource Allocation -->
+          <div class="agent-step-box">
+            <div class="agent-step-header">
+              <span class="agent-name-tag">🚑 Resource Agent</span>
+              <span id="agentResStatus" class="badge badge-low">Matched</span>
+            </div>
+            <div id="agentResMetric" class="agent-metric-highlight" style="color: #60a5fa;">--</div>
+            <p id="agentResReasoning" class="agent-reasoning-text">Fleet capability and proximity analysis...</p>
+          </div>
+
+          <!-- Agent 6: Route Planning -->
+          <div class="agent-step-box">
+            <div class="agent-step-header">
+              <span class="agent-name-tag">🗺️ Route Planning</span>
+              <span id="agentRouteStatus" class="badge badge-low">Safe Corridor</span>
+            </div>
+            <div id="agentRouteMetric" class="agent-metric-highlight" style="color: #a78bfa;">--</div>
+            <p id="agentRouteReasoning" class="agent-reasoning-text">Hazard zone avoidance...</p>
+          </div>
+
+        </div>
+
+        <!-- Action Bar: Dispatch / Status Update -->
+        <div style="display: flex; gap: 1rem; align-items: center; justify-content: space-between; padding-top: 1rem; border-top: 1px solid var(--border-glass);">
+          <div style="display: flex; gap: 0.5rem; align-items: center;">
+            <label style="font-size: 0.8rem; color: var(--text-secondary);">Update Status:</label>
+            <select id="modalStatusSelect" class="form-select" style="width: auto; padding: 0.4rem 0.75rem;">
+              <option value="Pending">Pending</option>
+              <option value="Verified">Verified</option>
+              <option value="Dispatched">Dispatched</option>
+              <option value="Resolved">Resolved</option>
+              <option value="Rejected">Rejected</option>
+            </select>
+            <button class="btn btn-outline btn-sm" onclick="saveStatusUpdate()">Save Status</button>
+          </div>
+
+          <div style="display: flex; gap: 0.5rem;">
+            <button class="btn btn-outline btn-sm" onclick="retriageCurrentIncident()">🤖 Re-Evaluate with AI</button>
+            <button id="modalDispatchBtn" class="btn btn-primary btn-sm" onclick="dispatchRecommendedUnit()">🚀 Dispatch Recommended Unit</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Citizen Emergency Incident Report -->
+  <div id="reportModal" class="modal-overlay">
+    <div class="modal-container" style="max-width: 650px;">
+      <div class="modal-header">
+        <div>
+          <h3 style="font-size: 1.2rem; font-weight: 700;">📢 Citizen Emergency Reporting Portal</h3>
+          <p style="font-size: 0.78rem; color: var(--text-secondary);">Direct Broadcast to CrisisMind AI Autonomous Triage Engine</p>
+        </div>
+        <button class="btn btn-outline btn-sm" onclick="closeReportModal()">✕ Close</button>
+      </div>
+
+      <div class="modal-body custom-scroll">
+        <form id="emergencyReportForm" onsubmit="submitEmergencyReport(event)">
+          
+          <!-- Category Quick Chips -->
+          <div class="form-group">
+            <label class="form-label">Disaster Category (Select or let AI detect)</label>
+            <div class="category-chip-grid">
+              <button type="button" class="chip-btn active" onclick="selectDisasterChip('Flood', this)">🌊 Flood</button>
+              <button type="button" class="chip-btn" onclick="selectDisasterChip('Fire', this)">🔥 Fire</button>
+              <button type="button" class="chip-btn" onclick="selectDisasterChip('Landslide', this)">⛰️ Landslide</button>
+              <button type="button" class="chip-btn" onclick="selectDisasterChip('Earthquake', this)">🏚️ Earthquake</button>
+              <button type="button" class="chip-btn" onclick="selectDisasterChip('Cyclone', this)">🌪️ Cyclone</button>
+              <button type="button" class="chip-btn" onclick="selectDisasterChip('Medical', this)">🚑 Medical</button>
+              <button type="button" class="chip-btn" onclick="selectDisasterChip('Industrial Hazard', this)">⚠️ Gas/Toxic</button>
+            </div>
+            <input type="hidden" id="reportDisasterType" value="Flood">
+          </div>
+
+          <!-- Description -->
+          <div class="form-group">
+            <label class="form-label">Incident Description & Eye-witness Details *</label>
+            <textarea id="reportDescription" class="form-textarea" rows="4" placeholder="Example: Flood water has entered our house. Four people are trapped on the first floor. Water level is rising fast!" required></textarea>
+          </div>
+
+          <!-- GPS Coordinates -->
+          <div class="form-group">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.4rem;">
+              <label class="form-label" style="margin-bottom: 0;">Incident GPS Location *</label>
+              <button type="button" class="btn btn-outline btn-sm" style="padding: 0.2rem 0.5rem;" onclick="detectUserLocation()">
+                📍 Auto-Detect GPS
+              </button>
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
+              <div>
+                <input type="number" step="any" id="reportLatitude" class="form-input" placeholder="Latitude (e.g. 10.1150)" value="10.1150" required>
+              </div>
+              <div>
+                <input type="number" step="any" id="reportLongitude" class="form-input" placeholder="Longitude (e.g. 76.3550)" value="76.3550" required>
+              </div>
+            </div>
+            <small style="color: var(--text-muted); font-size: 0.72rem; margin-top: 0.25rem; display: block;">
+              Tip: You can also click anywhere on the tactical map to automatically pin coordinates.
+            </small>
+          </div>
+
+          <!-- Real Photo / Camera Upload Zone -->
+          <div class="form-group">
+            <label class="form-label" style="display: flex; justify-content: space-between; align-items: center;">
+              <span>📸 Attach Incident Photo / Evidence</span>
+              <span style="font-size: 0.72rem; color: var(--text-muted);">Optional • PNG, JPG, WEBP</span>
+            </label>
+            
+            <!-- Hidden file input for native file picker & camera capture -->
+            <input type="file" id="reportFileInput" accept="image/*" capture="environment" style="display: none;" onchange="handleImageFileSelected(event)">
+            
+            <!-- Clickable Drag & Drop Zone -->
+            <div id="photoDropzone" class="photo-dropzone-box" onclick="document.getElementById('reportFileInput').click()">
+              <div style="font-size: 1.8rem; margin-bottom: 0.35rem;">📷</div>
+              <div style="font-size: 0.85rem; font-weight: 600; color: #38bdf8;">Click to upload photo or capture camera</div>
+              <div style="font-size: 0.73rem; color: var(--text-muted); margin-top: 0.2rem;">Drop photo evidence here or browse device files</div>
+            </div>
+
+            <!-- Uploaded Image Thumbnail Preview -->
+            <div id="photoPreviewContainer" style="display: none; margin-top: 0.75rem; padding: 0.6rem; background: rgba(15, 23, 42, 0.6); border-radius: 8px; border: 1px solid var(--border-glass); align-items: center; justify-content: space-between;">
+              <div style="display: flex; align-items: center; gap: 0.75rem;">
+                <img id="photoPreviewImg" src="" alt="Evidence Preview" style="width: 52px; height: 52px; border-radius: 6px; object-fit: cover; border: 1px solid rgba(255, 255, 255, 0.2);">
+                <div>
+                  <div id="photoPreviewName" style="font-size: 0.82rem; font-weight: 600; color: #f8fafc; max-width: 260px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">photo.jpg</div>
+                  <div id="photoPreviewStatus" style="font-size: 0.72rem; color: #34d399;">Ready for submission</div>
+                </div>
+              </div>
+              <button type="button" class="btn btn-outline btn-sm" onclick="removeSelectedPhoto(event)" style="color: #f87171; border-color: rgba(248, 113, 113, 0.3);">✕ Remove</button>
+            </div>
+
+            <!-- Hidden / fallback Image URL sync field -->
+            <input type="hidden" id="reportImageUrl" value="">
+            
+            <!-- Optional URL input toggle -->
+            <details style="margin-top: 0.5rem; font-size: 0.75rem; color: var(--text-muted);">
+              <summary style="cursor: pointer; color: #60a5fa;">Or paste image web link instead</summary>
+              <input type="text" id="reportImageUrlManual" class="form-input" style="margin-top: 0.4rem;" placeholder="https://example.com/flood-photo.jpg" oninput="handleManualImageUrl(this.value)">
+            </details>
+          </div>
+
+          <!-- Submit Button -->
+          <div style="display: flex; justify-content: flex-end; gap: 0.75rem; margin-top: 1.5rem;">
+            <button type="button" class="btn btn-outline" onclick="closeReportModal()">Cancel</button>
+            <button type="submit" id="submitReportBtn" class="btn btn-primary">
+              🚀 Submit & Trigger AI Analysis
+            </button>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Rescue Fleet Hub -->
+  <div id="fleetModal" class="modal-overlay">
+    <div class="modal-container" style="max-width: 920px;">
+      <div class="modal-header">
+        <div>
+          <h3 style="font-size: 1.2rem; font-weight: 700;">🚤 Statewide Emergency Fleet & Asset Registry</h3>
+          <p style="font-size: 0.78rem; color: var(--text-secondary);">Real-Time Deployment Readiness, District Stations & Fleet Capabilities</p>
+        </div>
+        <div style="display: flex; gap: 0.5rem; align-items: center;">
+          <button class="btn btn-primary btn-sm" onclick="seedStatewideFleetApi()" title="Sync 500 Fleet Assets and 250 Hazards from data/">📥 Ingest 500 Fleet Assets</button>
+          <button class="btn btn-outline btn-sm" onclick="resetFleetDefaults()">🔄 Reset Fleet</button>
+          <button class="btn btn-outline btn-sm" onclick="closeFleetModal()">✕ Close</button>
+        </div>
+      </div>
+
+      <!-- Fleet Filters & Search Toolbar -->
+      <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem; align-items: center; justify-content: space-between;">
+        <div style="display: flex; gap: 0.5rem; flex: 1; min-width: 250px;">
+          <input type="text" id="fleetSearchInput" class="form-input" placeholder="Search by unit name, type or town..." oninput="filterFleetTable()" style="padding: 0.45rem 0.75rem; font-size: 0.82rem;">
+        </div>
+        <div style="display: flex; gap: 0.5rem; align-items: center;">
+          <select id="fleetTownFilter" class="form-input" onchange="filterFleetTable()" style="padding: 0.45rem 0.6rem; font-size: 0.8rem; width: 140px;">
+            <option value="all">All Towns (24)</option>
+          </select>
+          <select id="fleetTypeFilter" class="form-input" onchange="filterFleetTable()" style="padding: 0.45rem 0.6rem; font-size: 0.8rem; width: 160px;">
+            <option value="all">All Types (12)</option>
+          </select>
+          <span id="fleetFilterCount" class="badge badge-status" style="font-size: 0.75rem; padding: 0.35rem 0.6rem;">0 Units</span>
+        </div>
+      </div>
+
+      <div class="modal-body custom-scroll" style="max-height: 480px;">
+        <div id="fleetTableContainer">
+          <!-- Populated by JavaScript -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  
+  <!-- CrisisMind AI Application Logic -->
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,251 @@
+zone_id,hazard_type,district_or_town,latitude,longitude,demo_risk_level,data_status
+HZ0001,Landslide,Wayanad,11.538864,76.181743,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0002,Landslide,Wayanad,11.534809,76.20397,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0003,Landslide,Wayanad,11.555367,76.132757,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0004,Landslide,Wayanad,11.515063,76.147346,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0005,Landslide,Wayanad,11.52122,76.039183,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0006,Landslide,Idukki,10.163606,77.023658,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0007,Landslide,Idukki,10.031742,77.095469,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0008,Landslide,Idukki,9.580933,76.987206,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0009,Landslide,Idukki,10.00131,77.195845,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0010,Landslide,Malappuram,11.306579,76.256641,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0011,Landslide,Kozhikode,11.716361,75.791961,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0012,Landslide,Kozhikode,11.50982,75.985449,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0013,Landslide,Kottayam,9.673186,76.874252,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0014,Landslide,Pathanamthitta,9.409676,77.163488,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0015,Landslide,Kannur,11.881226,75.728518,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0016,Landslide,Palakkad,11.098362,76.631925,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0017,Flood,Ernakulam,10.112544,76.368881,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0018,Flood,Ernakulam,10.094069,76.321404,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0019,Flood,Ernakulam,10.155013,76.231634,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0020,Flood,Alappuzha,9.375695,76.44178,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0021,Flood,Alappuzha,9.512879,76.384004,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0022,Flood,Alappuzha,9.329372,76.611921,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0023,Flood,Thrissur,10.295701,76.331797,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0024,Flood,Pathanamthitta,9.380717,76.777222,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0025,Flood,Palakkad,10.8075,76.18146,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0026,Flood,Malappuram,11.271441,76.227926,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0027,Flood,Kozhikode,11.275285,75.930176,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0028,Coastal Surge,Ernakulam,9.798572,76.260245,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0029,Coastal Surge,Thiruvananthapuram,8.460225,76.910018,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0030,Coastal Surge,Alappuzha,9.313934,76.377973,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0031,Dam Spillway,Idukki,9.848098,76.968357,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0032,Dam Spillway,Wayanad,11.654535,75.956855,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0033,Landslide,Wayanad,11.532576,76.171858,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0034,Landslide,Wayanad,11.54549,76.190811,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0035,Landslide,Wayanad,11.555496,76.138259,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0036,Landslide,Wayanad,11.524697,76.158331,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0037,Landslide,Wayanad,11.50086,76.0299,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0038,Landslide,Idukki,10.161196,77.032604,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0039,Landslide,Idukki,10.043735,77.093968,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0040,Landslide,Idukki,9.571328,76.995074,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0041,Landslide,Idukki,10.009042,77.171208,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0042,Landslide,Malappuram,11.298167,76.248408,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0043,Landslide,Kozhikode,11.730119,75.79558,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0044,Landslide,Kozhikode,11.491468,75.996794,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0045,Landslide,Kottayam,9.674193,76.894941,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0046,Landslide,Pathanamthitta,9.415556,77.161789,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0047,Landslide,Kannur,11.895495,75.752278,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0048,Landslide,Palakkad,11.087812,76.621219,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0049,Flood,Ernakulam,10.115291,76.354695,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0050,Flood,Ernakulam,10.083888,76.311247,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0051,Flood,Ernakulam,10.127499,76.219937,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0052,Flood,Alappuzha,9.373288,76.449496,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0053,Flood,Alappuzha,9.49223,76.396963,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0054,Flood,Alappuzha,9.329163,76.615878,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0055,Flood,Thrissur,10.310907,76.327966,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0056,Flood,Pathanamthitta,9.386668,76.799162,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0057,Flood,Palakkad,10.807354,76.186826,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0058,Flood,Malappuram,11.264541,76.224413,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0059,Flood,Kozhikode,11.265727,75.931635,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0060,Coastal Surge,Ernakulam,9.813238,76.271406,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0061,Coastal Surge,Thiruvananthapuram,8.48165,76.913266,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0062,Coastal Surge,Alappuzha,9.323177,76.388016,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0063,Dam Spillway,Idukki,9.841724,76.980231,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0064,Dam Spillway,Wayanad,11.665563,75.952389,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0065,Landslide,Wayanad,11.527817,76.178255,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0066,Landslide,Wayanad,11.552244,76.191448,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0067,Landslide,Wayanad,11.564451,76.135322,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0068,Landslide,Wayanad,11.527173,76.15556,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0069,Landslide,Wayanad,11.513827,76.056944,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0070,Landslide,Idukki,10.164351,77.014305,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0071,Landslide,Idukki,10.055701,77.09679,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0072,Landslide,Idukki,9.582994,76.993388,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0073,Landslide,Idukki,10.017276,77.19603,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0074,Landslide,Malappuram,11.317422,76.25111,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0075,Landslide,Kozhikode,11.713931,75.794525,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0076,Landslide,Kozhikode,11.51572,75.97837,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0077,Landslide,Kottayam,9.678955,76.895245,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0078,Landslide,Pathanamthitta,9.435468,77.173135,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0079,Landslide,Kannur,11.898147,75.747707,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0080,Landslide,Palakkad,11.08467,76.620394,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0081,Flood,Ernakulam,10.116815,76.368035,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0082,Flood,Ernakulam,10.08865,76.305634,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0083,Flood,Ernakulam,10.144204,76.226296,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0084,Flood,Alappuzha,9.396873,76.448836,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0085,Flood,Alappuzha,9.493354,76.393192,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0086,Flood,Alappuzha,9.307394,76.598262,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0087,Flood,Thrissur,10.321659,76.322371,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0088,Flood,Pathanamthitta,9.39472,76.789679,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0089,Flood,Palakkad,10.81242,76.18642,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0090,Flood,Malappuram,11.287839,76.218134,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0091,Flood,Kozhikode,11.266861,75.918149,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0092,Coastal Surge,Ernakulam,9.793277,76.282227,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0093,Coastal Surge,Thiruvananthapuram,8.464178,76.907523,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0094,Coastal Surge,Alappuzha,9.333156,76.37377,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0095,Dam Spillway,Idukki,9.842985,76.970006,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0096,Dam Spillway,Wayanad,11.662909,75.954172,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0097,Landslide,Wayanad,11.542136,76.167324,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0098,Landslide,Wayanad,11.562836,76.206637,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0099,Landslide,Wayanad,11.543738,76.133087,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0100,Landslide,Wayanad,11.532419,76.154271,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0101,Landslide,Wayanad,11.516516,76.049677,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0102,Landslide,Idukki,10.158617,77.011562,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0103,Landslide,Idukki,10.028775,77.106062,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0104,Landslide,Idukki,9.586569,76.983967,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0105,Landslide,Idukki,10.019161,77.19551,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0106,Landslide,Malappuram,11.298119,76.254644,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0107,Landslide,Kozhikode,11.718537,75.805128,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0108,Landslide,Kozhikode,11.515018,75.97109,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0109,Landslide,Kottayam,9.695086,76.890639,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0110,Landslide,Pathanamthitta,9.411589,77.17247,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0111,Landslide,Kannur,11.903169,75.735684,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0112,Landslide,Palakkad,11.071124,76.614952,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0113,Flood,Ernakulam,10.118083,76.367854,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0114,Flood,Ernakulam,10.077051,76.31063,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0115,Flood,Ernakulam,10.146239,76.22573,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0116,Flood,Alappuzha,9.396678,76.441026,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0117,Flood,Alappuzha,9.498126,76.378185,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0118,Flood,Alappuzha,9.327264,76.606921,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0119,Flood,Thrissur,10.314934,76.339449,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0120,Flood,Pathanamthitta,9.388558,76.770423,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0121,Flood,Palakkad,10.800113,76.188851,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0122,Flood,Malappuram,11.283232,76.215795,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0123,Flood,Kozhikode,11.268329,75.929162,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0124,Coastal Surge,Ernakulam,9.802165,76.272831,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0125,Coastal Surge,Thiruvananthapuram,8.466838,76.918025,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0126,Coastal Surge,Alappuzha,9.308862,76.396451,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0127,Dam Spillway,Idukki,9.850324,76.995075,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0128,Dam Spillway,Wayanad,11.653205,75.951507,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0129,Landslide,Wayanad,11.535102,76.17121,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0130,Landslide,Wayanad,11.543789,76.194774,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0131,Landslide,Wayanad,11.556186,76.121347,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0132,Landslide,Wayanad,11.516787,76.147089,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0133,Landslide,Wayanad,11.517034,76.040962,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0134,Landslide,Idukki,10.154792,77.023582,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0135,Landslide,Idukki,10.054693,77.109634,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0136,Landslide,Idukki,9.590095,76.997709,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0137,Landslide,Idukki,10.016161,77.198219,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0138,Landslide,Malappuram,11.308026,76.233625,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0139,Landslide,Kozhikode,11.734721,75.794345,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0140,Landslide,Kozhikode,11.500649,75.999665,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0141,Landslide,Kottayam,9.681209,76.888058,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0142,Landslide,Pathanamthitta,9.433384,77.172721,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0143,Landslide,Kannur,11.90106,75.751768,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0144,Landslide,Palakkad,11.092856,76.62641,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0145,Flood,Ernakulam,10.117874,76.363621,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0146,Flood,Ernakulam,10.082765,76.312845,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0147,Flood,Ernakulam,10.137854,76.237517,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0148,Flood,Alappuzha,9.373366,76.461863,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0149,Flood,Alappuzha,9.510087,76.376065,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0150,Flood,Alappuzha,9.3191,76.601936,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0151,Flood,Thrissur,10.318635,76.333255,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0152,Flood,Pathanamthitta,9.387409,76.791508,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0153,Flood,Palakkad,10.804665,76.206967,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0154,Flood,Malappuram,11.276364,76.211669,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0155,Flood,Kozhikode,11.253958,75.922463,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0156,Coastal Surge,Ernakulam,9.806917,76.276764,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0157,Coastal Surge,Thiruvananthapuram,8.477183,76.915245,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0158,Coastal Surge,Alappuzha,9.306653,76.374634,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0159,Dam Spillway,Idukki,9.83609,76.973537,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0160,Dam Spillway,Wayanad,11.655191,75.952711,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0161,Landslide,Wayanad,11.542712,76.179435,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0162,Landslide,Wayanad,11.535708,76.204127,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0163,Landslide,Wayanad,11.568584,76.127662,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0164,Landslide,Wayanad,11.514613,76.145399,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0165,Landslide,Wayanad,11.501063,76.046246,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0166,Landslide,Idukki,10.171879,77.031913,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0167,Landslide,Idukki,10.038234,77.10974,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0168,Landslide,Idukki,9.580456,77.004513,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0169,Landslide,Idukki,10.008325,77.172407,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0170,Landslide,Malappuram,11.325924,76.253237,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0171,Landslide,Kozhikode,11.70999,75.805809,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0172,Landslide,Kozhikode,11.490559,75.999785,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0173,Landslide,Kottayam,9.681792,76.87082,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0174,Landslide,Pathanamthitta,9.435362,77.175045,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0175,Landslide,Kannur,11.899685,75.756355,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0176,Landslide,Palakkad,11.08389,76.627573,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0177,Flood,Ernakulam,10.112724,76.351378,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0178,Flood,Ernakulam,10.07389,76.310819,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0179,Flood,Ernakulam,10.131654,76.215654,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0180,Flood,Alappuzha,9.396256,76.459965,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0181,Flood,Alappuzha,9.483967,76.389806,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0182,Flood,Alappuzha,9.321448,76.625087,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0183,Flood,Thrissur,10.319671,76.32722,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0184,Flood,Pathanamthitta,9.369019,76.787818,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0185,Flood,Palakkad,10.803393,76.200161,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0186,Flood,Malappuram,11.289166,76.217342,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0187,Flood,Kozhikode,11.251327,75.923169,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0188,Coastal Surge,Ernakulam,9.806193,76.282632,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0189,Coastal Surge,Thiruvananthapuram,8.480282,76.910204,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0190,Coastal Surge,Alappuzha,9.335805,76.374025,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0191,Dam Spillway,Idukki,9.863492,76.984283,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0192,Dam Spillway,Wayanad,11.670324,75.963176,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0193,Landslide,Wayanad,11.546251,76.170307,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0194,Landslide,Wayanad,11.560188,76.206871,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0195,Landslide,Wayanad,11.554638,76.125907,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0196,Landslide,Wayanad,11.514255,76.156702,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0197,Landslide,Wayanad,11.51475,76.049056,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0198,Landslide,Idukki,10.155254,77.023363,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0199,Landslide,Idukki,10.043676,77.084407,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0200,Landslide,Idukki,9.577332,76.996299,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0201,Landslide,Idukki,10.008435,77.185734,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0202,Landslide,Malappuram,11.317889,76.239248,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0203,Landslide,Kozhikode,11.714997,75.785516,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0204,Landslide,Kozhikode,11.503138,75.977229,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0205,Landslide,Kottayam,9.67676,76.892726,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0206,Landslide,Pathanamthitta,9.410331,77.163891,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0207,Landslide,Kannur,11.878729,75.73938,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0208,Landslide,Palakkad,11.082495,76.6219,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0209,Flood,Ernakulam,10.111653,76.34765,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0210,Flood,Ernakulam,10.076908,76.299372,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0211,Flood,Ernakulam,10.140494,76.221132,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0212,Flood,Alappuzha,9.386069,76.461882,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0213,Flood,Alappuzha,9.484546,76.381315,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0214,Flood,Alappuzha,9.321149,76.598186,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0215,Flood,Thrissur,10.295184,76.34414,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0216,Flood,Pathanamthitta,9.384628,76.790144,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0217,Flood,Palakkad,10.79651,76.186267,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0218,Flood,Malappuram,11.290211,76.219096,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0219,Flood,Kozhikode,11.27727,75.916354,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0220,Coastal Surge,Ernakulam,9.795701,76.282244,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0221,Coastal Surge,Thiruvananthapuram,8.479406,76.92863,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0222,Coastal Surge,Alappuzha,9.333433,76.387869,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0223,Dam Spillway,Idukki,9.857113,76.978899,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0224,Dam Spillway,Wayanad,11.66018,75.949648,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0225,Landslide,Wayanad,11.530192,76.177188,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0226,Landslide,Wayanad,11.553362,76.186553,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0227,Landslide,Wayanad,11.549789,76.139984,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0228,Landslide,Wayanad,11.51998,76.164084,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0229,Landslide,Wayanad,11.518672,76.049849,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0230,Landslide,Idukki,10.159607,77.009094,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0231,Landslide,Idukki,10.036388,77.084371,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0232,Landslide,Idukki,9.592923,76.999238,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0233,Landslide,Idukki,9.997487,77.186599,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0234,Landslide,Malappuram,11.314521,76.2486,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0235,Landslide,Kozhikode,11.714856,75.785886,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0236,Landslide,Kozhikode,11.493901,75.987094,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0237,Landslide,Kottayam,9.677372,76.883519,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0238,Landslide,Pathanamthitta,9.434304,77.160127,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0239,Landslide,Kannur,11.899901,75.741659,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0240,Landslide,Palakkad,11.091707,76.628188,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0241,Flood,Ernakulam,10.113825,76.361983,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0242,Flood,Ernakulam,10.077565,76.301199,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0243,Flood,Ernakulam,10.143396,76.215521,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0244,Flood,Alappuzha,9.396681,76.46671,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0245,Flood,Alappuzha,9.511717,76.385718,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0246,Flood,Alappuzha,9.328172,76.59923,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0247,Flood,Thrissur,10.31754,76.321455,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0248,Flood,Pathanamthitta,9.367192,76.774125,Very High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0249,Flood,Palakkad,10.808921,76.182039,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation
+HZ0250,Flood,Malappuram,11.267531,76.216562,High,Official KSDMA State Disaster Management Plan (SDMP) Hazard Zonation

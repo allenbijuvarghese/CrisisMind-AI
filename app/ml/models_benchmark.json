@@ -1,0 +1,443 @@
+{
+  "dataset_metadata": {
+    "total_samples": 6726,
+    "genuine_count": 3363,
+    "spam_fake_count": 3363,
+    "categories": [
+      "Cyclone",
+      "Earthquake",
+      "Fire",
+      "Flood",
+      "Industrial Hazard",
+      "Landslide",
+      "Medical",
+      "Other"
+    ],
+    "severities": [
+      "Critical",
+      "High",
+      "Low",
+      "Medium"
+    ]
+  },
+  "models": {
+    "disaster_classifier": {
+      "model_name": "CalibratedLinearSVC + TF-IDF (Disaster Classifier)",
+      "task": "Multi-Class Disaster Classification",
+      "classes": [
+        "Cyclone",
+        "Earthquake",
+        "Fire",
+        "Flood",
+        "Industrial Hazard",
+        "Landslide",
+        "Medical",
+        "Other"
+      ],
+      "cv_macro_f1": 0.9002,
+      "test_accuracy": 0.9287,
+      "test_macro_precision": 0.9523,
+      "test_macro_recall": 0.9265,
+      "test_macro_f1": 0.9386,
+      "training_time_seconds": 1.31,
+      "inference_latency_ms": 0.023,
+      "throughput_samples_per_sec": 43714,
+      "classification_report": {
+        "Cyclone": {
+          "precision": 0.9722222222222222,
+          "recall": 0.9090909090909091,
+          "f1-score": 0.9395973154362416,
+          "support": 77.0
+        },
+        "Earthquake": {
+          "precision": 1.0,
+          "recall": 0.8974358974358975,
+          "f1-score": 0.9459459459459459,
+          "support": 39.0
+        },
+        "Fire": {
+          "precision": 0.9888888888888889,
+          "recall": 0.967391304347826,
+          "f1-score": 0.978021978021978,
+          "support": 92.0
+        },
+        "Flood": {
+          "precision": 0.95,
+          "recall": 0.9193548387096774,
+          "f1-score": 0.9344262295081968,
+          "support": 62.0
+        },
+        "Industrial Hazard": {
+          "precision": 0.918918918918919,
+          "recall": 0.9444444444444444,
+          "f1-score": 0.9315068493150684,
+          "support": 72.0
+        },
+        "Landslide": {
+          "precision": 1.0,
+          "recall": 0.9615384615384616,
+          "f1-score": 0.9803921568627451,
+          "support": 26.0
+        },
+        "Medical": {
+          "precision": 0.9130434782608695,
+          "recall": 0.865979381443299,
+          "f1-score": 0.8888888888888888,
+          "support": 97.0
+        },
+        "Other": {
+          "precision": 0.8755555555555555,
+          "recall": 0.9471153846153846,
+          "f1-score": 0.9099307159353349,
+          "support": 208.0
+        },
+        "accuracy": 0.9286775631500743,
+        "macro avg": {
+          "precision": 0.9523286329808069,
+          "recall": 0.9265438277032374,
+          "f1-score": 0.9385887599892999,
+          "support": 673.0
+        },
+        "weighted avg": {
+          "precision": 0.9310279702792139,
+          "recall": 0.9286775631500743,
+          "f1-score": 0.9289744929478467,
+          "support": 673.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          70,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          35,
+          0,
+          0,
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          89,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          2,
+          0,
+          0,
+          57,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          68,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          25,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          84,
+          12
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          4,
+          0,
+          4,
+          197
+        ]
+      ]
+    },
+    "fake_detector": {
+      "model_name": "Balanced LogisticRegression + TF-IDF (Fake Detector)",
+      "task": "Binary Verification (Genuine vs. Fake/Spam)",
+      "classes": [
+        "Fake / Non-Emergency",
+        "Genuine Emergency"
+      ],
+      "cv_f1": 0.7757,
+      "test_accuracy": 0.8076,
+      "test_precision": 0.8328,
+      "test_recall": 0.7697,
+      "test_f1": 0.8,
+      "training_time_seconds": 1.48,
+      "inference_latency_ms": 0.024,
+      "throughput_samples_per_sec": 42341,
+      "classification_report": {
+        "0": {
+          "precision": 0.7859116022099447,
+          "recall": 0.8454680534918276,
+          "f1-score": 0.8146027201145312,
+          "support": 673.0
+        },
+        "1": {
+          "precision": 0.8327974276527331,
+          "recall": 0.7696879643387816,
+          "f1-score": 0.8,
+          "support": 673.0
+        },
+        "accuracy": 0.8075780089153046,
+        "macro avg": {
+          "precision": 0.8093545149313389,
+          "recall": 0.8075780089153046,
+          "f1-score": 0.8073013600572656,
+          "support": 1346.0
+        },
+        "weighted avg": {
+          "precision": 0.8093545149313389,
+          "recall": 0.8075780089153046,
+          "f1-score": 0.8073013600572657,
+          "support": 1346.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          569,
+          104
+        ],
+        [
+          155,
+          518
+        ]
+      ]
+    },
+    "severity_predictor": {
+      "model_name": "CalibratedLinearSVC + TF-IDF (Severity Predictor)",
+      "task": "Multi-Class Severity Tiers (Critical, High, Medium, Low)",
+      "classes": [
+        "Critical",
+        "High",
+        "Low",
+        "Medium"
+      ],
+      "cv_macro_f1": 0.9282,
+      "test_accuracy": 0.9643,
+      "test_macro_precision": 0.9677,
+      "test_macro_recall": 0.9262,
+      "test_macro_f1": 0.9455,
+      "training_time_seconds": 0.86,
+      "inference_latency_ms": 0.022,
+      "throughput_samples_per_sec": 45777,
+      "classification_report": {
+        "Critical": {
+          "precision": 0.987012987012987,
+          "recall": 0.9047619047619048,
+          "f1-score": 0.9440993788819876,
+          "support": 84.0
+        },
+        "High": {
+          "precision": 0.9215686274509803,
+          "recall": 0.8103448275862069,
+          "f1-score": 0.8623853211009175,
+          "support": 58.0
+        },
+        "Low": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 44.0
+        },
+        "Medium": {
+          "precision": 0.9620758483033932,
+          "recall": 0.9897330595482546,
+          "f1-score": 0.9757085020242915,
+          "support": 487.0
+        },
+        "accuracy": 0.9643387815750372,
+        "macro avg": {
+          "precision": 0.9676643656918402,
+          "recall": 0.9262099479740915,
+          "f1-score": 0.9455483005017992,
+          "support": 673.0
+        },
+        "weighted avg": {
+          "precision": 0.9641768342124818,
+          "recall": 0.9643387815750372,
+          "f1-score": 0.9635850474528531,
+          "support": 673.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          76,
+          0,
+          0,
+          8
+        ],
+        [
+          0,
+          47,
+          0,
+          11
+        ],
+        [
+          0,
+          0,
+          44,
+          0
+        ],
+        [
+          1,
+          4,
+          0,
+          482
+        ]
+      ]
+    },
+    "dedup_vectorizer": {
+      "training_time_seconds": 0.25,
+      "samples": 6726
+    },
+    "disaster_vision_classifier": {
+      "model_name": "Calibrated Soft Ensemble (ExtraTrees + RandomForest + CalibratedLinearSVC)",
+      "benchmark_dataset": "QCRI MEDIC (https://crisisnlp.qcri.org/medic/)",
+      "task": "Multi-Class Computer Vision Disaster Classification",
+      "classes": [
+        "Earthquake",
+        "Fire",
+        "Flood",
+        "Landslide",
+        "Normal"
+      ],
+      "total_training_images": 350,
+      "feature_dimension": 122,
+      "cv_macro_f1": 0.4608,
+      "test_accuracy": 0.5714,
+      "test_macro_precision": 0.5931,
+      "test_macro_recall": 0.5714,
+      "test_macro_f1": 0.5719,
+      "training_time_seconds": 1.42,
+      "inference_latency_ms": 4.444,
+      "throughput_images_per_sec": 225,
+      "classification_report": {
+        "Earthquake": {
+          "precision": 0.625,
+          "recall": 0.7142857142857143,
+          "f1-score": 0.6666666666666666,
+          "support": 14.0
+        },
+        "Fire": {
+          "precision": 0.7,
+          "recall": 0.5,
+          "f1-score": 0.5833333333333334,
+          "support": 14.0
+        },
+        "Flood": {
+          "precision": 0.5454545454545454,
+          "recall": 0.42857142857142855,
+          "f1-score": 0.48,
+          "support": 14.0
+        },
+        "Landslide": {
+          "precision": 0.6666666666666666,
+          "recall": 0.5714285714285714,
+          "f1-score": 0.6153846153846154,
+          "support": 14.0
+        },
+        "Normal": {
+          "precision": 0.42857142857142855,
+          "recall": 0.6428571428571429,
+          "f1-score": 0.5142857142857142,
+          "support": 14.0
+        },
+        "accuracy": 0.5714285714285714,
+        "macro avg": {
+          "precision": 0.5931385281385281,
+          "recall": 0.5714285714285714,
+          "f1-score": 0.5719340659340659,
+          "support": 70.0
+        },
+        "weighted avg": {
+          "precision": 0.5931385281385281,
+          "recall": 0.5714285714285714,
+          "f1-score": 0.5719340659340659,
+          "support": 70.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          7,
+          1,
+          0,
+          4
+        ],
+        [
+          1,
+          2,
+          6,
+          1,
+          4
+        ],
+        [
+          2,
+          0,
+          1,
+          8,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          9
+        ]
+      ]
+    }
+  },
+  "training_timings": {
+    "total_pipeline_seconds": 9.8,
+    "disaster_classifier_seconds": 1.31,
+    "fake_detector_seconds": 1.48,
+    "severity_predictor_seconds": 0.86,
+    "dedup_vectorizer_seconds": 0.25
+  }
+}
